@@ -1,0 +1,16 @@
+{
+  "altai": {
+    "precincts": 1834,
+    "pairs": 1680861,
+    "complete_assignments": 94,
+    "sensitivity_repeats": 8,
+    "recomputation_ARI": 1
+  },
+  "rostov": {
+    "precincts": 2550,
+    "pairs": 3249975,
+    "complete_assignments": 94,
+    "sensitivity_repeats": 8,
+    "recomputation_ARI": 1
+  }
+}

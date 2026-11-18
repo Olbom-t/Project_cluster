@@ -1,0 +1,45 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "scripts": [
+    {
+      "script": "screen",
+      "seconds": 23.19363507700109,
+      "peak_kib": 869096
+    },
+    {
+      "script": "trees",
+      "seconds": 18.96819319399947,
+      "peak_kib": 512084
+    },
+    {
+      "script": "relaxed",
+      "seconds": 4.858084642000904,
+      "peak_kib": 449880
+    },
+    {
+      "script": "adaptive",
+      "seconds": 1.8986829960012983,
+      "peak_kib": 453224
+    },
+    {
+      "script": "stability",
+      "seconds": 151.49267044299995,
+      "peak_kib": 1142880
+    },
+    {
+      "script": "perturbations",
+      "seconds": 12.342448215000331,
+      "peak_kib": 945724
+    },
+    {
+      "script": "conclude",
+      "seconds": 1.956844647997059,
+      "peak_kib": 140220
+    },
+    {
+      "script": "validate",
+      "seconds": 3.918864660001418,
+      "peak_kib": 511808
+    }
+  ]
+}

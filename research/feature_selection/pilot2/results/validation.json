@@ -1,0 +1,24 @@
+{
+  "altai": {
+    "n": 1834,
+    "pairs": 1680861,
+    "envelope_reductions": 68,
+    "checked_partitions": 108,
+    "clusters": 55507,
+    "sensitivity_rows": 2160,
+    "raw_file_sha256": "c9bab89bddd2590e8e0ff0c2da09221b4d4a731d305601b15abc1af989019749",
+    "working_table_sha256": "ec64094f698038114835c6d5667caca1fb91dccac45d709fc725f5a75e4eb018",
+    "config_sha256": "f354a177f6410e66a7b0cd263c95de1626b5ccc8dfea2cdb873aa3a994450a47"
+  },
+  "rostov": {
+    "n": 2550,
+    "pairs": 3249975,
+    "envelope_reductions": 0,
+    "checked_partitions": 14,
+    "clusters": 168,
+    "sensitivity_rows": 280,
+    "raw_file_sha256": "c6089b0d48ccee9fc14c6f32639389dae15d3ffd64e20def1542559f5d58c9f2",
+    "working_table_sha256": "c36d7a15049ff0a8346da25e336dd07b6f57c7ec557a0aa8aa6292b267c4ee21",
+    "config_sha256": "f354a177f6410e66a7b0cd263c95de1626b5ccc8dfea2cdb873aa3a994450a47"
+  }
+}

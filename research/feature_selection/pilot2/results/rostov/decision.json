@@ -1,0 +1,11 @@
+{
+  "initial": 15,
+  "final": 15,
+  "full": 15,
+  "same_mask": 8,
+  "repeats": 8,
+  "mean_ari_reselection": 0.6403718496772499,
+  "mean_ari_full": 0.6403718496772499,
+  "policy": "absolute majority and ARI >= full on the eight matched 80-percent replicates",
+  "nontrivial_reduction": false
+}

@@ -1,0 +1,23 @@
+﻿method,selected,algorithm,metric,k,criterion_met,coverage
+full,1 2 3 4,complete,TV,24,True,0.97568627451
+full,1 2 3 4,average,TV,24,False,0.76862745098
+full,1 2 3 4,kmedoids,TV,12,True,0.912156862745
+full,1 2 3 4,complete,H,24,False,0.563529411765
+full,1 2 3 4,complete,JSroot,24,False,0.796470588235
+variance,2 4,complete,TV,24,True,0.946274509804
+exact,2 4,complete,TV,24,True,0.946274509804
+forward,2 4,complete,TV,24,True,0.946274509804
+variance,2 4,average,TV,24,False,0.807843137255
+exact,2 4,average,TV,24,False,0.807843137255
+forward,2 4,average,TV,24,False,0.807843137255
+variance,2 4,kmedoids,TV,24,True,0.93137254902
+exact,2 4,kmedoids,TV,24,True,0.93137254902
+forward,2 4,kmedoids,TV,24,True,0.93137254902
+exact,2 4,complete,H,24,False,0.788235294118
+exact,2 4,complete,JSroot,24,False,0.78862745098
+laplacian,1 2,complete,TV,24,True,0.909803921569
+backward,1 2,complete,TV,24,True,0.909803921569
+laplacian,1 2,average,TV,24,False,0.899215686275
+backward,1 2,average,TV,24,False,0.899215686275
+laplacian,1 2,kmedoids,TV,12,True,0.905098039216
+backward,1 2,kmedoids,TV,12,True,0.905098039216

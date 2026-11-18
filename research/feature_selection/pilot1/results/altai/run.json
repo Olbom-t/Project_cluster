@@ -1,0 +1,14 @@
+{
+  "n": 1834,
+  "pairs": 1680861,
+  "table_sha256": "ec64094f698038114835c6d5667caca1fb91dccac45d709fc725f5a75e4eb018",
+  "config_sha256": "8838eb813cd4bd3b5565ade2f0c7398fd6fe833aacc738a28792cd08b4e446b3",
+  "python": "3.12.14",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  }
+}

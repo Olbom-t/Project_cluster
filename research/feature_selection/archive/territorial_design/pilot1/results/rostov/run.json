@@ -1,0 +1,29 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "table_sha256": "342c59074c549d6da4ae8026a3c11d7d275556eda7f146f09a2ac4027e55c21f",
+  "config_sha256": "5d95f007fe79f9859234a7248bd592486473cdfbc084d5bfd0257b5e171fbb51",
+  "timing_seconds": {
+    "metrics": 1.36978995499976,
+    "search_and_geometry": 3.277979481999864,
+    "cluster": 8.552781917000175,
+    "stability": 8.449467532999734
+  },
+  "rows": {
+    "fit": 1539,
+    "probe": 539,
+    "reserve": 472
+  },
+  "tiks": {
+    "fit": 37,
+    "probe": 13,
+    "reserve": 13
+  }
+}

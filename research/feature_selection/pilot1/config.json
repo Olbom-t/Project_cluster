@@ -1,0 +1,47 @@
+{
+  "datasets": {
+    "altai": "Алтайский край_дума.csv",
+    "rostov": "Ростовская область_президент.csv"
+  },
+  "seed": 20261118,
+  "tv_scenarios": [
+    0.02,
+    0.05,
+    0.1
+  ],
+  "f_scenario": 0.9,
+  "auto_diameter_scenario": 0.05,
+  "fixed_k": [
+    3,
+    6,
+    12,
+    24
+  ],
+  "stability_k": 12,
+  "neighbours": [
+    5,
+    10,
+    20
+  ],
+  "graph_neighbours": 10,
+  "duma_search_pairs": 4096,
+  "loss_quantile": 0.95,
+  "stability_repeats": 8,
+  "stability_overlap_scenario": 0.75,
+  "minimum_support_scenarios": [
+    2,
+    5
+  ],
+  "example_tv_targets": [
+    0.001,
+    0.015,
+    0.04,
+    0.08,
+    0.2
+  ],
+  "example_same_tv_band": [
+    0.049,
+    0.051
+  ],
+  "stability_ballot_fraction": 0.8
+}

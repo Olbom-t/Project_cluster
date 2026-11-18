@@ -1,0 +1,54 @@
+{
+  "altai": {
+    "identical_tables_and_dictionary": 20,
+    "identical_files": [
+      "automatic_k.csv",
+      "cluster_stability.csv",
+      "cluster_summary.csv",
+      "clusters.csv",
+      "components.json",
+      "distance_cdf.csv",
+      "examples.csv",
+      "feature_frequency.csv",
+      "fit_paths.csv",
+      "fit_subset_scores.csv",
+      "metric_agreement.csv",
+      "metric_summary.csv",
+      "probe_assignments.csv",
+      "probe_geometry.csv",
+      "probe_loss_witness.csv",
+      "probe_refit_paths.csv",
+      "probe_refit_subset_scores.csv",
+      "split.csv",
+      "stability.csv",
+      "stability_tiks.csv"
+    ],
+    "identical_run_settings": true
+  },
+  "rostov": {
+    "identical_tables_and_dictionary": 20,
+    "identical_files": [
+      "automatic_k.csv",
+      "cluster_stability.csv",
+      "cluster_summary.csv",
+      "clusters.csv",
+      "components.json",
+      "distance_cdf.csv",
+      "examples.csv",
+      "feature_frequency.csv",
+      "fit_paths.csv",
+      "fit_subset_scores.csv",
+      "metric_agreement.csv",
+      "metric_summary.csv",
+      "probe_assignments.csv",
+      "probe_geometry.csv",
+      "probe_loss_witness.csv",
+      "probe_refit_paths.csv",
+      "probe_refit_subset_scores.csv",
+      "split.csv",
+      "stability.csv",
+      "stability_tiks.csv"
+    ],
+    "identical_run_settings": true
+  }
+}

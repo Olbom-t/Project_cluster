@@ -1,0 +1,15 @@
+﻿name,mask,representation,mode,ari_between
+full,16383,pool,fixed,0.272003889688
+full,16383,pool,auto,0.0942490407855
+multi,13311,pool,fixed,0.272003889688
+multi,13311,pool,auto,0.0942490407855
+mean_pool,8765,pool,fixed,0.266400978273
+mean_pool,8765,pool,auto,0.0921053052131
+variance_pool,637,pool,fixed,0.254623170445
+variance_pool,637,pool,auto,0.089147650312
+variance_drop,637,drop,fixed,0.269943698696
+variance_drop,637,drop,auto,0.0813108260995
+laplacian_pool,8317,pool,fixed,0.260441143817
+laplacian_pool,8317,pool,auto,0.0857088145127
+laplacian_drop,8317,drop,fixed,0.333272932058
+laplacian_drop,8317,drop,auto,0.0800947898561

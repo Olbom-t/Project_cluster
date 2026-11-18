@@ -1,0 +1,2 @@
+-r ../pilot1/requirements.txt
+XlsxWriter==3.2.9
