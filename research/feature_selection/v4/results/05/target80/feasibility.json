@@ -1,0 +1,16 @@
+{
+  "target": 0.8,
+  "requested_k_max": null,
+  "min_J": 0.0,
+  "k": 132,
+  "covered": 858,
+  "coverage": 0.23552017567938513,
+  "certified_upper_any": 0.8956903650837222,
+  "certified_upper_cap": 0.8956903650837222,
+  "exact_tree_capacity": 0.15975844084545704,
+  "mathematically_impossible": false,
+  "impossible_with_cap": false,
+  "impossible_on_this_tree_even_without_J": true,
+  "found": false,
+  "general_status": "решение не найдено, общей невозможности не доказано"
+}
