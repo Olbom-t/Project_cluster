@@ -1,0 +1,37 @@
+{
+  "inputs": {
+    "protocol.json": "a0f981ecb0b8e209405235678daca1214b33d84545378b8cb56fa5a8c38e93aa",
+    "study.py": "b70941df40d31dd18645dea3ff145f7aa8cef7cf454fc619eee44b7a82e2e6af",
+    "transfer.py": "89267914711f9ed8f0bf0de7de865f6e17e166fd6cb2222f2e5e2802a29358ed",
+    "../pilot2/adaptive.py": "17882aa2bdf154088c486cd85ac72ad78c7f014352459372be822dca2114d83d",
+    "../pilot2/stability.py": "d7aaa0aa993e4e0a47ee10ab95fe3a3bb308e5133c766d44b221bcd73fdf2158",
+    "../pilot1/core.py": "1d24726ccc76427d87274431a6fd455f0bfe67c66074c456ccc6761ea4dc885a"
+  },
+  "development_evidence": {
+    "altai/objectives_by_size.csv": "799068ebfeb96caa16116abae6970c41cc754a72a3026918e113377958224905",
+    "altai/intensity.csv": "93ef6334f5287908a5c8eb7deb3e8a9c27e4725e0f8ff4662af4ef28571570fe",
+    "altai/thresholds.csv": "0bb69fbe0173788decca6ea2667ed0c500c0cd462e5d0c09abe0481d82ee8e46",
+    "altai/previous_gates.csv": "386a37e5e77090cdff04649d0cdee544f95c5729713cc0f5005fee4acee0fa6b",
+    "altai/linkages.csv": "40e08960099520d999aa40bc80450a1c8808632d9977e0c168d645f7a96753ea",
+    "altai/single_effects.csv": "448661dd2578edbbdd128f3415cb6f836dd2f095edc3543152e0c15ca831b726",
+    "rostov/objectives_by_size.csv": "4fa54509266fdc325254d4f0641008620a2310330a6e6c616744263f1d8de143",
+    "rostov/intensity.csv": "bdb0b5c237d2d88b4b817a192c06d72db8f7caf5a2b9af57e8850ee2f71a5669",
+    "rostov/thresholds.csv": "036deafb8e95b951bed071182923f8f2e4852c5b7193fca4cb93a708fe33d666",
+    "rostov/previous_gates.csv": "4c4fe275675bee605cbf9152d14185fce418c25e01c0e35ef3dd5b37fa0654c5",
+    "rostov/linkages.csv": "14ffad0a3c7233ba75f0f374f8d084ea5accb07571786a4b858b7e69d3537e8f",
+    "rostov/single_effects.csv": "4bc2b0422bf6523f598a5283b58b0d5de2850d5027f44189347ca6b99e9b22c4"
+  },
+  "tested_later": [
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11"
+  ],
+  "decision": "Full reference vs single constrained procedure. An absolute-similarity coverage claim is independent of mask selection. No outcome-driven tuning on ten files."
+}

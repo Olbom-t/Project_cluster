@@ -1,0 +1,18 @@
+{
+  "version":"3.0",
+  "development_files":["01","12"],
+  "transfer_files":["02","03","04","05","06","07","08","09","10","11"],
+  "unit":"one eligible precinct, equal weight, each campaign file separate",
+  "geometry":"TV on fractions of valid votes, pool remainder; replay raw votes for evaluation",
+  "candidates":"all nonempty true reductions for d=4; for d=14 choose residual pair of minimum exact mean TV loss, grow by one minimum-mean component at a time, deterministic source-order ties; always include full",
+  "tau":0.05,"alpha":0.90,"primary_cap":30,"reference_coverage_scenario":0.80,
+  "geometry_max_q99":0.01,"geometry_max_false":0.10,"local_neighbour_count":10,
+  "local_tolerance":0.001,"min_local_in_band":0.90,
+  "max_absolute_coverage_drop":0.01,"max_absolute_pair_fraction_drop":0.01,"max_extra_singleton_fraction":0.01,
+  "choice":"minimum effective dimension subject to original geometry and cluster guards; ties by highest coverage, tolerant neighbourhood score, lowest mean loss, numerical mask",
+  "cluster":"complete linkage, prune tree at cap for maximum absolute coverage then equal-precinct recovery, then fewest groups",
+  "repeats":20,"ballot_fraction":0.95,"seed":20261119,"replicate_offset":100,
+  "confirmation":"original proposal selected in strict majority; for the fixed original challenger vs full, paired bootstrap lower 5-percentile of mean ARI difference >= -0.02, coverage and within-pair fraction >= -0.01; otherwise full",
+  "bootstrap_repeats":4000,"bootstrap_seed":20262020,
+  "interpretation":"All thresholds are provisional operational margins on a finite array and simulated perturbations. Report prespecified alternatives and feasibility independently of representation."
+}

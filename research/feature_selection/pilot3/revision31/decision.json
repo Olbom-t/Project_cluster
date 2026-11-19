@@ -1,0 +1,25 @@
+{
+  "reason": "Monte Carlo precision: three tentative reductions had indeterminate ARI differences at 20 draws. Extending every preselected reduction to 80 indicated three confirmations. Replay the entire comparison on all twelve with 80 paired draws and unchanged geometry, coverage, quality and ARI margins. All twelve are development data for this revision.",
+  "version30_receipts": {
+    "01": "c62ad39d39a516202d89409769844c535d89b3a2a63651b279ca4160e8f7453a",
+    "02": "9ef4401970f6aa1cc53cc40954f210a69bb791c79e522a42ff1ee210e10e5492",
+    "03": "5a09bf18e4778442047904ca11d04820fb9797d53b1e909143b5bc0e22a8db58",
+    "04": "48594d3f1aea495acfe6634afdeb2966da20ac88cb614d9f31bf57ce5a4caed9",
+    "05": "2a26b5c5377e0b9aaffc715a92bfb0dfe30ec8300569bc5b8af143c08bbc6f74",
+    "06": "d516d22418874751e611107839a09cc27274155c4445abab373fd855360def09",
+    "07": "777dfaffb5fad891c8b9ce82218675698136ef0a3ef3bdd272e568725adbd524",
+    "08": "7c6b4ae364e5fc7c02b0666e9053666a9f0b1396598e9924cfb300d03c43447e",
+    "09": "12094197c587fd410f01df61377676217d1c375cacd2fb77c97685193113f491",
+    "10": "30c3723649cd60fd4de1a9e29b6aee4570e735b57db5534a451cc3b33be0a56a",
+    "11": "eae2e7337a21235d0414b97e1be4f91922a41a6add7ceae4946a05ee6816c776",
+    "12": "decde694289884adb655e463f65483ce03b4bf2fd27b7680c80f43eae2e79068"
+  },
+  "exploratory_precision_receipts": {
+    "01": "71820cbd35670d0e7c324f7b1fbd91909cda00ad782c27bd4317765ca11649d3",
+    "07": "a147da22d4ea8a6345f9b507db431ecea11374d11ab5c3db781decb0d263a0be",
+    "09": "d96ce8a632567825b0a5839ada0f3b5ed3a74ff5531506ae037eab3d4dca3548",
+    "11": "a5db46424abcc8d5d67fb5a1cb058e331f67e6fe78b041f2b11f1da08495e4e1"
+  },
+  "locked_code_hash": "89267914711f9ed8f0bf0de7de865f6e17e166fd6cb2222f2e5e2802a29358ed",
+  "config_hash": "120a4d9983415507bdb14725fe061906ef10e7621579839450b2ec965138875f"
+}
