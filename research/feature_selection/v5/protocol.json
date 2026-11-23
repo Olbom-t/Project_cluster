@@ -1,0 +1,41 @@
+{
+  "version": "5.0-pilot",
+  "parent": "a8ce3b00e51321b55e4a014acc1ec36b5edd8b71",
+  "datasets": [
+    "01",
+    "11",
+    "12"
+  ],
+  "split_seed": 2711,
+  "discovery_fraction": "floor(2n/3)",
+  "k": [
+    3,
+    5,
+    8,
+    12,
+    20,
+    32,
+    50,
+    100
+  ],
+  "primary_compression": 0.5,
+  "secondary_compressions": [
+    0.6,
+    0.7
+  ],
+  "bootstrap_seed": 9121,
+  "confirmation_hyper": 32,
+  "confirmation_multi": 16,
+  "heldout_hyper": 24,
+  "heldout_multi": 12,
+  "min_ari_gain": 0.02,
+  "max_own_increase": 0.005,
+  "max_relative_own_increase": 0.05,
+  "silhouette_margin": 0.02,
+  "q95_margin": 0.01,
+  "familywise_one_sided": 0.05,
+  "max_multi_ari_decline": 0.02,
+  "assignment_confidence": 0.8,
+  "hierarchy": "average linkage; nearest medoid reassignment",
+  "two_level": "main type with highest total distance to medoid; fit two local medoids; compare same total k+1 flat"
+}

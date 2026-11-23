@@ -1,0 +1,9 @@
+spec,algorithm,k,median_seconds
+full,medoids,50,0.0526881770002
+full,hierarchy,50,0.216261301
+drop_2.8.9.10.11.12.13.14,medoids,50,0.033793564
+drop_2.8.9.10.11.12.13.14,hierarchy,50,0.188015747
+pool_2.8.9.10.11.12.13.14,medoids,50,0.0359360890002
+pool_2.8.9.10.11.12.13.14,hierarchy,50,0.199766572
+weighted,medoids,50,0.0407900720002
+weighted,hierarchy,50,0.207985132

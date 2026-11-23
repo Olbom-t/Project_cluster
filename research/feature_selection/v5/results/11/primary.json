@@ -1,0 +1,10 @@
+{
+  "primary": "full",
+  "algorithm": "medoids",
+  "k": 8,
+  "n": 2614,
+  "discovery_compromise": false,
+  "diagnostics": [
+    "hold: у большинства УИК частота совпадения метки ниже 0,8"
+  ]
+}

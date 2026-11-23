@@ -1,0 +1,13 @@
+{
+  "algorithm": "medoids",
+  "k": 8,
+  "compromise": false,
+  "targets": [
+    "full",
+    "drop_2.8.11.12",
+    "pool_9.11",
+    "weighted"
+  ],
+  "n_train": 1742,
+  "n_test": 872
+}
