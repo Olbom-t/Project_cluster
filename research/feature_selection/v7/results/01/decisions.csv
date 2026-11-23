@@ -1,0 +1,4 @@
+spec,algorithm,k,training_violations,hold_pass,whole_pass,hold_reason,whole_reason,chosen
+full,hierarchy,12,0,False,False,выигрыш ARI,выигрыш ARI,True
+drop_11,hierarchy,12,0,False,False,"выигрыш ARI, неухудшение обеих моделей",геометрия относительно полного профиля,False
+pool_2.13,hierarchy,12,0,False,False,"геометрия относительно полного профиля, выигрыш ARI, неухудшение обеих моделей",неухудшение обеих моделей,False

@@ -1,0 +1,4 @@
+spec,algorithm,k,training_violations,hold_pass,whole_pass,hold_reason,whole_reason,chosen
+full,medoids,3,0,False,False,выигрыш ARI,выигрыш ARI,True
+drop_3,medoids,3,0,False,False,"геометрия относительно полного профиля, выигрыш ARI, неухудшение обеих моделей, Q99 деформации >2 п. п.","выигрыш ARI, неухудшение обеих моделей, Q99 деформации >2 п. п.",False
+pool_3.4,medoids,3,0,False,False,"выигрыш ARI, неухудшение обеих моделей, Q99 деформации >2 п. п.","выигрыш ARI, неухудшение обеих моделей, Q99 деформации >2 п. п.",False

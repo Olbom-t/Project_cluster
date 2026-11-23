@@ -1,0 +1,6 @@
+{
+  "algorithm": "medoids",
+  "k": 12,
+  "compromise": false,
+  "origin": "transported_full_profile"
+}

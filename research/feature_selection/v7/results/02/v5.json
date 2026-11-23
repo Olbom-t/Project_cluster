@@ -1,0 +1,6 @@
+{
+  "algorithm": "hierarchy",
+  "k": 32,
+  "compromise": false,
+  "origin": "transported_full_profile"
+}

@@ -1,0 +1,100 @@
+{
+  "specs": {
+    "full": {
+      "modes": {
+        "balanced": [
+          "hierarchy",
+          5
+        ],
+        "homogeneity": [
+          "hierarchy",
+          5
+        ],
+        "stability": [
+          "hierarchy",
+          5
+        ]
+      },
+      "halves": [
+        [
+          "hierarchy",
+          5
+        ],
+        [
+          "hierarchy",
+          5
+        ]
+      ],
+      "training_violations": 0
+    },
+    "drop_4": {
+      "modes": {
+        "balanced": [
+          "hierarchy",
+          5
+        ],
+        "homogeneity": [
+          "hierarchy",
+          5
+        ],
+        "stability": [
+          "hierarchy",
+          5
+        ]
+      },
+      "halves": [
+        [
+          "hierarchy",
+          5
+        ],
+        [
+          "hierarchy",
+          5
+        ]
+      ],
+      "training_violations": 0
+    },
+    "pool_3.4": {
+      "modes": {
+        "balanced": [
+          "hierarchy",
+          5
+        ],
+        "homogeneity": [
+          "hierarchy",
+          5
+        ],
+        "stability": [
+          "hierarchy",
+          5
+        ]
+      },
+      "halves": [
+        [
+          "hierarchy",
+          5
+        ],
+        [
+          "hierarchy",
+          5
+        ]
+      ],
+      "training_violations": 0
+    }
+  },
+  "partners": [
+    3,
+    0,
+    3,
+    0
+  ],
+  "n": 1698,
+  "d": 4,
+  "names": [
+    "Даванков Владислав Андреевич",
+    "Путин Владимир Владимирович",
+    "Слуцкий Леонид Эдуардович",
+    "Харитонов Николай Михайлович"
+  ],
+  "panel_size": 512
+}

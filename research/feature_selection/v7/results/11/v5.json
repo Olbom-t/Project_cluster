@@ -1,0 +1,6 @@
+{
+  "algorithm": "medoids",
+  "k": 8,
+  "compromise": false,
+  "origin": "historical"
+}

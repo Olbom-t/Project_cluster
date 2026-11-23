@@ -1,0 +1,10 @@
+{
+  "n": 694,
+  "panel": 231,
+  "algorithm": "hierarchy",
+  "k": 3,
+  "search_seconds": 1.881729038002959,
+  "fit_and_quality_seconds": 0.20315492599911522,
+  "peak_MiB": 237.05078125,
+  "platform": "Linux"
+}

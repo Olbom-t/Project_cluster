@@ -1,0 +1,17 @@
+spec,model,rep,algorithm,k,changed,ari,fixed_on_same_draw,delta_retuning
+full,hyper,0,hierarchy,3,False,1,1,0
+full,hyper,1,medoids,3,True,0.0359416288282,0.608351449967,-0.572409821138
+full,hyper,2,hierarchy,3,False,0.629560806227,0.629560806227,0
+full,hyper,3,hierarchy,3,False,0.558906177715,0.558906177715,0
+full,hyper,4,hierarchy,3,False,0.955046527561,0.955046527561,0
+full,hyper,5,hierarchy,3,False,0.950942580982,0.950942580982,0
+full,hyper,6,hierarchy,3,False,0.950942580982,0.950942580982,0
+full,hyper,7,hierarchy,3,False,0.519346675215,0.519346675215,0
+full,multi,0,medoids,3,True,0.0485486704667,0.608351449967,-0.5598027795
+full,multi,1,medoids,5,True,0.0508717525632,0.897320759044,-0.846449006481
+full,multi,2,medoids,5,True,0.0448600854674,0.630623881277,-0.58576379581
+full,multi,3,hierarchy,5,True,0.272805323131,0.676316541085,-0.403511217954
+full,multi,4,medoids,3,True,0.306096825735,0.608351449967,-0.302254624232
+full,multi,5,hierarchy,3,False,1,1,0
+full,multi,6,hierarchy,3,False,0.629670019518,0.629670019518,0
+full,multi,7,medoids,5,True,0.0404601438556,0.551925712955,-0.5114655691
