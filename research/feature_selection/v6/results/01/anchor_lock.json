@@ -1,0 +1,18 @@
+{
+  "v5": [
+    "medoids",
+    50
+  ],
+  "pilot": [
+    "hierarchy",
+    50
+  ],
+  "deep0": [
+    "hierarchy",
+    50
+  ],
+  "deep1": [
+    "hierarchy",
+    50
+  ]
+}

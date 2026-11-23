@@ -1,0 +1,9 @@
+mode,loss99_limit,n,discarded,discarded_with_gain,discarded_geometry_and_gain
+drop,0.005,48,48,43,24
+drop,0.01,48,47,42,23
+drop,0.02,48,37,34,15
+drop,0.05,48,29,28,9
+pool,0.005,34,33,27,17
+pool,0.01,34,27,22,12
+pool,0.02,34,18,15,5
+pool,0.05,34,14,12,2

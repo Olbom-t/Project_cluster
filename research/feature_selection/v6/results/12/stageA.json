@@ -1,0 +1,32 @@
+{
+  "families": {
+    "baseline": "full",
+    "direct": "drop_4",
+    "aggregate": "pool_1.4",
+    "weights": "weighted",
+    "stability_only": "pool_1.4",
+    "geometry_only": "full"
+  },
+  "models": {
+    "drop_4": {
+      "algorithm": "medoids",
+      "k": 5,
+      "compromise": false
+    },
+    "full": {
+      "algorithm": "hierarchy",
+      "k": 20,
+      "compromise": false
+    },
+    "pool_1.4": {
+      "algorithm": "medoids",
+      "k": 5,
+      "compromise": false
+    },
+    "weighted": {
+      "algorithm": "hierarchy",
+      "k": 20,
+      "compromise": false
+    }
+  }
+}

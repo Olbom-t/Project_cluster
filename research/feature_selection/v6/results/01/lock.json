@@ -1,0 +1,22 @@
+{
+  "drop_2.8.9.10.11.12.13.14": {
+    "algorithm": "hierarchy",
+    "k": 32,
+    "compromise": true
+  },
+  "full": {
+    "algorithm": "hierarchy",
+    "k": 50,
+    "compromise": true
+  },
+  "pool_2.8.9.10.11.12.13.14": {
+    "algorithm": "hierarchy",
+    "k": 36,
+    "compromise": true
+  },
+  "weighted": {
+    "algorithm": "hierarchy",
+    "k": 50,
+    "compromise": true
+  }
+}

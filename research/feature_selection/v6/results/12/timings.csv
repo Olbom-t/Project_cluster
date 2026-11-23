@@ -1,0 +1,13 @@
+spec,algorithm,k,model,median,sum,count
+drop_4,hierarchy,20,hyper,0.2882415695,8.109647464,24
+drop_4,hierarchy,20,multi,0.184169893,5.093605879,24
+drop_4,medoids,5,hyper,0.2676306125,7.258816041,24
+drop_4,medoids,5,multi,0.1774749655,4.546270977,24
+full,hierarchy,20,hyper,0.288409181,8.437143118,24
+full,hierarchy,20,multi,0.1929589065,5.296312612,24
+pool_1.4,hierarchy,20,hyper,0.285117035,7.892254859,24
+pool_1.4,hierarchy,20,multi,0.178599175,4.859744516,24
+pool_1.4,medoids,5,hyper,0.2279209825,6.668836445,24
+pool_1.4,medoids,5,multi,0.1829243045,4.731977458,24
+weighted,hierarchy,20,hyper,0.288163059,8.068352363,24
+weighted,hierarchy,20,multi,0.191736346,5.209715214,24

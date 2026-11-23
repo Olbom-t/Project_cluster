@@ -1,0 +1,9 @@
+radius,algorithm,k,ari,compromise
+0.45,medoids,3,0.69030813027,True
+0.5,medoids,50,0.34772884322,False
+0.55,medoids,32,0.46803413469,False
+0.6,hierarchy,50,0.62217913979,False
+0.65,hierarchy,32,0.66343308413,False
+0.7,hierarchy,20,0.67388123724,False
+0.75,medoids,3,0.69030813027,False
+0.85,medoids,3,0.69030813027,False

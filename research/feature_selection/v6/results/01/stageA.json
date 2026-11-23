@@ -1,0 +1,42 @@
+{
+  "families": {
+    "baseline": "full",
+    "direct": "drop_2.8.9.10.11.12.13.14",
+    "aggregate": "pool_2.8.9.10.11.12.13.14",
+    "weights": "weighted",
+    "stability_only": "drop_1.2.3.4.5.6.8.9.10.11.12.13.14",
+    "geometry_only": "pool_8.11"
+  },
+  "models": {
+    "drop_1.2.3.4.5.6.8.9.10.11.12.13.14": {
+      "algorithm": "hierarchy",
+      "k": 70,
+      "compromise": true
+    },
+    "drop_2.8.9.10.11.12.13.14": {
+      "algorithm": "hierarchy",
+      "k": 32,
+      "compromise": true
+    },
+    "full": {
+      "algorithm": "hierarchy",
+      "k": 50,
+      "compromise": true
+    },
+    "pool_2.8.9.10.11.12.13.14": {
+      "algorithm": "hierarchy",
+      "k": 36,
+      "compromise": true
+    },
+    "pool_8.11": {
+      "algorithm": "hierarchy",
+      "k": 50,
+      "compromise": true
+    },
+    "weighted": {
+      "algorithm": "hierarchy",
+      "k": 50,
+      "compromise": true
+    }
+  }
+}

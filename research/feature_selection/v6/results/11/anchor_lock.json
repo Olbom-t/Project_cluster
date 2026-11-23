@@ -1,0 +1,18 @@
+{
+  "v5": [
+    "medoids",
+    8
+  ],
+  "pilot": [
+    "medoids",
+    5
+  ],
+  "deep0": [
+    "medoids",
+    5
+  ],
+  "deep1": [
+    "medoids",
+    5
+  ]
+}

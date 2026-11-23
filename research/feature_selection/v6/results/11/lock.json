@@ -1,0 +1,22 @@
+{
+  "drop_2.8.11.12": {
+    "algorithm": "medoids",
+    "k": 8,
+    "compromise": true
+  },
+  "full": {
+    "algorithm": "medoids",
+    "k": 5,
+    "compromise": false
+  },
+  "pool_9.11": {
+    "algorithm": "medoids",
+    "k": 5,
+    "compromise": false
+  },
+  "weighted": {
+    "algorithm": "medoids",
+    "k": 5,
+    "compromise": false
+  }
+}
