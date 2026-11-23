@@ -1,0 +1,10 @@
+{
+ "version":"7.0-stage-B",
+ "A":["01","11","12"], "B":["02","03","04","05","06","07","08","09","10"],
+ "k":[3,5,8,12,20,32,50,80],
+ "algorithms":["medoids","hierarchy"], "panel_limit":512, "split_seed":73501,
+ "selection_repeats":32,"screen_repeats":8,"fixed_repeats":32,"outer_repeats":8,
+ "draw_fraction":0.95,"ari_margin":0.02,"peer_J":0.5,"peer_weak_limit":0.5,"large_J":0.5,
+ "loss99":0.02,"confidence":0.95,"jackknife_blocks":8,"default":"balanced",
+ "seeds":{"selection":1100000,"screen":1200000,"control":1300000,"whole":1400000,"outer":1500000,"inner_outer":1600000,"bootstrap":71291}
+}
