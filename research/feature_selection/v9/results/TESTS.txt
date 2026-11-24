@@ -1,0 +1,10 @@
+test_deformation (__main__.TestSearch.test_deformation) ... ok
+test_invalid (__main__.TestSearch.test_invalid) ... ok
+test_partitions (__main__.TestSearch.test_partitions) ... ok
+test_replay_small (__main__.TestSearch.test_replay_small) ... ok
+test_two_coordinates (__main__.TestSearch.test_two_coordinates) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.941s
+
+OK

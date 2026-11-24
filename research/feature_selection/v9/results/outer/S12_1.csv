@@ -1,0 +1,5 @@
+key,model,rep,original,s,alg,k,same_set,same_config,original_dim,dim,reduced,ari_pipeline,ari_fixed,ari_full_pipeline,delta_utility,equivalent,eqARI,metric_delta,eq_reason
+S12_1,hyper,0,1.2.4.8,1.2.4.8,medoids,3,True,True,3,3,False,0.9436235513123874,0.9436235513123874,0.9436235513123874,0.0,True,1.0,0.0,identical
+S12_1,hyper,1,1.2.4.8,1.2.4.8,hierarchy,3,True,False,3,3,False,0.747571329898655,0.9766464774535172,0.747571329898655,0.0,False,0.7441551863871709,0.0,"geometry,hyper,multi"
+S12_1,multi,0,1.2.4.8,1.2.4.8,hierarchy,5,True,False,3,3,False,0.7128038929046697,0.8181680064597935,0.7128038929046697,0.0,False,0.735436820140151,0.0,"geometry,hyper,multi"
+S12_1,multi,1,1.2.4.8,1.2.4.8,hierarchy,5,True,False,3,3,False,0.6663694422862458,0.45889823591006007,0.6663694422862458,0.0,False,0.735436820140151,0.0,"geometry,hyper,multi"

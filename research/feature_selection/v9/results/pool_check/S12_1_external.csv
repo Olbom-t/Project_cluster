@@ -1,0 +1,5 @@
+key,model,rep,s,dim,same_set,ari_pipeline,delta_utility,equivalent,eqARI,metric_delta,eq_reason
+S12_1,hyper,0,1.2.4.8,3,True,0.9436235513123874,0.0,True,1.0,0.0,identical
+S12_1,hyper,1,1.2.4.8,3,True,0.747571329898655,0.0,False,0.7441551863871709,0.0,"geometry,hyper,multi"
+S12_1,multi,0,1.2.4.8,3,True,0.7128038929046697,0.0,False,0.735436820140151,0.0,"geometry,hyper,multi"
+S12_1,multi,1,1.2.4.8,3,True,0.6663694422862458,0.0,False,0.735436820140151,0.0,"geometry,hyper,multi"

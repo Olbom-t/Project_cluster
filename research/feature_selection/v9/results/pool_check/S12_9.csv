@@ -1,0 +1,5 @@
+key,mode,direction,s,dim,k,algorithm,Q95,loss99,truth,target_all
+S12_9,fixed,geometry,1.2.4.8,3,3,medoids,0.1249110409149364,0.0,0.5422768263753147,
+S12_9,fixed,cluster,1.2.4.8,3,3,medoids,0.1249110409149364,0.0,0.5422768263753147,
+S12_9,adaptive,geometry,1.2.4.8,3,3,medoids,0.1249110409149364,0.0,0.5422768263753147,
+S12_9,adaptive,cluster,1.2.4.8,3,3,medoids,0.1249110409149364,0.0,0.5422768263753147,

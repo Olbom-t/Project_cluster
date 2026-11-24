@@ -1,0 +1,9 @@
+mode,direction,dim,miss,Q_missed,S_missed,viol_missed,sc,rep
+fixed,geometry,1,False,0.0,0.0,0,11,1
+fixed,geometry,2,False,0.0,0.0,0,11,1
+fixed,cluster,1,False,0.0,0.0,0,11,1
+fixed,cluster,2,False,0.0,0.0,0,11,1
+adaptive,geometry,1,False,0.0,0.0,0,11,1
+adaptive,geometry,2,True,0.0006247914975720248,0.02339687452677508,-1,11,1
+adaptive,cluster,1,False,0.0,0.0,0,11,1
+adaptive,cluster,2,True,0.0006247914975720248,0.02339687452677508,-1,11,1

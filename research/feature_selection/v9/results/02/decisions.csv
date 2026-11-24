@@ -1,0 +1,9 @@
+mode,direction,strict,s,alg,k,dim,seconds
+fixed,geometry,False,1.2.4.8,medoids,5,3,12.895755825000379
+fixed,geometry,True,1.2.4.8,medoids,5,3,12.900722035999934
+fixed,cluster,False,1.2.4.8,medoids,5,3,12.901583159000438
+fixed,cluster,True,1.2.4.8,medoids,5,3,12.902257778001513
+adaptive,geometry,False,1.2.4.8,medoids,5,3,12.902961858002527
+adaptive,geometry,True,1.2.4.8,medoids,5,3,12.903604537001229
+adaptive,cluster,False,1.2.4.8,medoids,5,3,12.908707606002281
+adaptive,cluster,True,1.2.4.8,medoids,5,3,12.909641231002752

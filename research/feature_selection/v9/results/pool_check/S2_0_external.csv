@@ -1,0 +1,5 @@
+key,model,rep,s,dim,same_set,ari_pipeline,delta_utility,equivalent,eqARI,metric_delta,eq_reason
+S2_0,hyper,0,1.2.12,2,True,1.0,0.0,True,1.0,0.0,identical
+S2_0,hyper,1,1.2.12,2,True,1.0,0.0,True,1.0,0.0,identical
+S2_0,multi,0,1.2.4.8,3,False,1.0,0.0,True,1.0,0.0008996844229625867,paired_TOST
+S2_0,multi,1,1.2.12,2,True,1.0,0.0,True,1.0,0.0,identical

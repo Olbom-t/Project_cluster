@@ -1,0 +1,5 @@
+key,mode,direction,s,dim,k,algorithm,Q95,loss99,truth,target_all
+S10_5,fixed,geometry,3.12.16,2,3,hierarchy,0.0808603309843999,0.0016299488275606,1.0,True
+S10_5,fixed,cluster,3.12.16,2,3,hierarchy,0.0808603309843999,0.0016299488275606,1.0,True
+S10_5,adaptive,geometry,3.12.16,2,3,hierarchy,0.0808603309843999,0.0016299488275606,1.0,True
+S10_5,adaptive,cluster,3.12.16,2,3,hierarchy,0.0808603309843999,0.0016299488275606,1.0,True
