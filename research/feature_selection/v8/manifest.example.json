@@ -1,0 +1,1 @@
+{"theta": null, "files": [{"file":"election.csv","sha256":"SHA256_OF_FILE","encoding":"utf-8-sig","delimiter":";","id":"precinct","valid":"valid_votes","votes":["option_a","option_b","option_c"],"documented_remote_ids":[]}]}
