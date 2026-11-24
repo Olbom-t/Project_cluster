@@ -1,0 +1,7 @@
+sc,rep,model,draw,spec,selected,agreement,same_parameters,ari,truth_ARI
+2,2,hyper,0,pool_3.4,pool_3.4,True,True,1.0,1.0
+2,2,hyper,1,pool_3.4,pool_3.4,True,True,1.0,1.0
+2,2,hyper,2,pool_3.4,full,False,True,1.0,1.0
+2,2,multi,0,pool_3.4,full,False,True,1.0,1.0
+2,2,multi,1,pool_3.4,full,False,True,1.0,1.0
+2,2,multi,2,pool_3.4,full,False,True,1.0,1.0

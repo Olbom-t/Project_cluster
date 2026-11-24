@@ -38,7 +38,7 @@ def md(df):
 
 
 def document(name, sections):
-    (ROOT / (name + ".md")).write_text("\n\n".join(sections) + "\n", encoding="utf-8")
+    (ROOT / (name + ".md")).write_text("\n\n".join(sections).rstrip() + "\n", encoding="utf-8")
 
 
 def main():

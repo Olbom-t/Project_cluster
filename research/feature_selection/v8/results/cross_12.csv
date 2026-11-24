@@ -1,0 +1,7 @@
+key,panel,stream,algorithm,k
+12,0,1100000,medoids,5
+12,0,1105544,hierarchy,12
+12,1,1100000,medoids,5
+12,1,1105544,medoids,5
+12,2,1100000,hierarchy,12
+12,2,1105544,medoids,3

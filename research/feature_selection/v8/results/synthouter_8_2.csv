@@ -1,0 +1,7 @@
+sc,rep,model,draw,spec,selected,agreement,same_parameters,ari,truth_ARI
+8,2,hyper,0,full,full,True,False,0.7482915450608867,0.32537022115295466
+8,2,hyper,1,full,full,True,False,0.47621023786223127,0.2211472774578927
+8,2,hyper,2,full,full,True,True,0.7529180050728463,0.21811588168346083
+8,2,multi,0,full,full,True,False,0.41451468196765295,0.1989654234570817
+8,2,multi,1,full,full,True,False,0.442422517349143,0.22031937502268162
+8,2,multi,2,full,full,True,False,0.1991310318538302,0.00440158457044536

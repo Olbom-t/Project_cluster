@@ -1,0 +1,9 @@
+key,model,rep,original_spec,original_algorithm,original_k,candidate,spec,algorithm,k,ari,fixed
+05,hyper,0,full,hierarchy,12,pool_11.12,full,medoids,5,0.4556774979513539,0.8768739285837268
+05,hyper,1,full,hierarchy,12,pool_11.12,full,medoids,3,0.02367817143284136,0.7679131246735668
+05,hyper,2,full,hierarchy,12,pool_11.12,full,medoids,3,0.3040335652833458,0.796681699724527
+05,hyper,3,full,hierarchy,12,pool_11.12,full,hierarchy,12,0.5988913057188895,0.5988913057188895
+05,multi,0,full,hierarchy,12,pool_8.11,full,medoids,3,0.02367817143284136,0.7561410572133553
+05,multi,1,full,hierarchy,12,pool_8.11,full,medoids,5,0.2021918346301451,0.7365846993425325
+05,multi,2,full,hierarchy,12,pool_11.12,full,hierarchy,12,0.750835966711386,0.750835966711386
+05,multi,3,full,hierarchy,12,pool_11.12,full,hierarchy,12,0.7210175809205346,0.7210175809205346

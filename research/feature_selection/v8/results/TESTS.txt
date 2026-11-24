@@ -1,0 +1,8 @@
+test_exact_split (__main__.CoreTest.test_exact_split) ... ok
+test_generator_and_seeds (__main__.CoreTest.test_generator_and_seeds) ... ok
+test_manifest_and_cli (__main__.CoreTest.test_manifest_and_cli) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 7.252s
+
+OK
