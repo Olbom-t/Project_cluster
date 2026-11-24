@@ -160,7 +160,9 @@ def search(c, panel_size=256, pairs=3072, beam=6, finalists=4):
     for s in first.scores: bydim[coords(s,d)].append(s)
     working={m:diverse(first.scores,g,max(12,4*finalists)) for m,g in bydim.items()}
     prox=first
-    for total in sorted(set([min(pairs,768),pairs])-{192}):
+    stages=sorted(set([min(pairs,768),pairs]))
+    for total in stages:
+        if total==192 and panel_size<=144: continue
         prox=Proxy(c[panel(len(c),panel_size)],total)
         prox.eval([s for g in working.values() for s in g])
         if total!=pairs:
