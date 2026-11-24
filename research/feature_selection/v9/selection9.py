@@ -32,16 +32,21 @@ def make_plan(c,offset=0,audit=False):
         for (alg,k),(q,gap,ari) in obs.items():
             rows.append(dict(s=s,dim=coords(s,d),alg=alg,k=k,Q=q,gap=gap,H=np.mean(ari[:3]),M=np.mean(ari[3:]),S=min(np.mean(ari[:3]),np.mean(ari[3:])),loss=universe[s][0],short=s in set_short))
     z=pd.DataFrame(rows)
-    # Same within-representation ranking for adaptive full and alternatives. Full baseline is the
-    # previously selected anchor for both comparisons; candidate k cannot exceed its k.
-    ad=[]
-    for s,g in z.groupby('s',sort=False):
-        if s==bits:r=g[(g.alg==base[0])&(g.k==base[1])].iloc[0]
-        else:
-            ranks=pd.DataFrame({'Q':g.Q,'S':-g.S}).rank(method='min')
-            r=g.assign(worst=ranks.max(axis=1),best=ranks.min(axis=1)).sort_values(['worst','best','k','Q','alg']).iloc[0]
-        ad.append(r)
-    adapt=pd.DataFrame(ad);fixed=z[(z.alg==base[0])&(z.k==base[1])]
+    # One rule for every representation, including the full profile. Stabilize the
+    # common maximum k on the full profile before comparing representations.
+    def resolution_winner(g):
+        ranks=pd.DataFrame({'Q':g.Q,'S':-g.S}).rank(method='min')
+        return g.assign(worst=ranks.max(axis=1),best=ranks.min(axis=1)).sort_values(['worst','best','k','Q','alg']).iloc[0]
+    full_grid=z[z.s.map(lambda s:s==bits)]
+    cap=max(ks)
+    while True:
+        champion=resolution_winner(full_grid[full_grid.k<=cap])
+        if champion.k==cap:break
+        cap=int(champion.k)
+    base=champion.alg,int(champion.k)
+    limited=z[z.k<=cap]
+    adapt=pd.DataFrame([resolution_winner(g) for _,g in limited.groupby('s',sort=False)])
+    fixed=limited[(limited.alg==base[0])&(limited.k==base[1])]
     ref=fixed[fixed.s.map(lambda x:x==bits)].iloc[0]
     curve=[];finals=[];skips=[]
     for mode,df in [('fixed',fixed),('adaptive',adapt)]:
