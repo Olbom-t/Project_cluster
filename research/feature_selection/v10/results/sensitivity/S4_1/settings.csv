@@ -1,0 +1,4 @@
+strategy,panel,pairs,beam,finalists,broad,short,with_history
+legacy_budget,144,192,4,2,28,6,9
+primary,256,3072,6,4,28,12,15
+wide,384,6144,12,8,28,21,23

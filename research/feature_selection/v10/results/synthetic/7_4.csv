@@ -1,0 +1,8 @@
+sc,rep,kind,spec,dim,alg,k,d,seconds,truth_blocks,exact,found_fraction,wrong_operation,reduced,latent,q,c10,loss,structure_defined
+7,4,fixed_cluster,1.2.4.8,3,hierarchy,20,4,1.1940618970002106,,,,,False,,0.06222517300109463,0.7722222222222223,0.0,False
+7,4,fixed_geometry,1.2.4.8,3,hierarchy,20,4,1.1940618970002106,,,,,False,,0.06222517300109463,0.7722222222222223,0.0,False
+7,4,adaptive_cluster,1.2.4.8,3,hierarchy,20,4,1.1940618970002106,,,,,False,,0.06222517300109463,0.7722222222222223,0.0,False
+7,4,adaptive_geometry,1.2.4.8,3,hierarchy,20,4,1.1940618970002106,,,,,False,,0.06222517300109463,0.7722222222222223,0.0,False
+7,4,full,1.2.4.8,3,hierarchy,20,4,1.1940618970002106,,,,,False,,0.06222517300109463,0.7722222222222223,0.0,False
+7,4,v9_geometry,1.2.4.8,3,medoids,3,4,0.6112467279999692,,,,,False,,0.1478333492525004,0.0,0.0,False
+7,4,v9_cluster,1.2.4.8,3,medoids,3,4,0.6112467279999692,,,,,False,,0.1478333492525004,0.0,0.0,False

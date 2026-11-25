@@ -1,0 +1,5 @@
+mode,direction,initial_dim,final_dim,local_tests,local_steps
+fixed,cluster,5,5,0,0
+fixed,geometry,5,5,0,0
+adaptive,cluster,5,5,0,0
+adaptive,geometry,5,5,0,0

@@ -1,0 +1,10 @@
+test_closure_and_full_class (__main__.Verification.test_closure_and_full_class) ... ok
+test_dynamic_program (__main__.Verification.test_dynamic_program) ... ok
+test_group_bounds (__main__.Verification.test_group_bounds) ... ok
+test_local_validation_is_executed_for_a_reduction (__main__.Verification.test_local_validation_is_executed_for_a_reduction) ... ok
+test_seeds (__main__.Verification.test_seeds) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 11.731s
+
+OK
