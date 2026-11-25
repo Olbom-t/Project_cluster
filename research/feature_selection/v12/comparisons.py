@@ -81,3 +81,61 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def domain_effect():
+    rows = []
+
+    def keep(code, cohort, domain, method, r, full, truth=None, labs=None):
+        z = next(v for v in full if key(v) == key(r))
+        rows.append(
+            dict(
+                case=code,
+                cohort=cohort,
+                domain=domain,
+                method=method,
+                alg=r["alg"],
+                k=r["k"],
+                full_q=z["q"],
+                full_c10=z["c10"],
+                true_ari=old.overlap(truth, labs[key(r)])[0]
+                if truth is not None
+                else np.nan,
+            )
+        )
+
+    for i in range(1, 13):
+        code = f"{i:02}"
+        _, c, ids = old.data(code)
+        c, _ = old.canonical(c, ids)
+        panelrows, _ = grids(c)
+        full = pd.read_csv(OUT / "grid" / f"{code}.csv").to_dict("records")
+        for domain, g in [("panel", panelrows), ("whole", full)]:
+            locked = [r for r in g if r["k"] in old.KS]
+            if domain == "panel":
+                r = old.choose_resolution(locked)
+            else:
+                r = (
+                    pd.read_csv(OUT / "decisions" / f"{code}.csv")
+                    .query("mode=='11rank'")
+                    .iloc[0]
+                )
+            for mode, z in [
+                ("old_rule_old_grid", r),
+                ("new_rule_old_grid", setting(locked)[0]),
+                ("new_rule_new_grid", setting(g)[0]),
+            ]:
+                keep(code, "historical", domain, mode, z, full)
+    for sc in range(1, 9):
+        for i in range(9):
+            c, y = sample(sc, i)
+            c, _ = old.canonical(c, list(map(str, range(c.shape[1]))))
+            g, l = grids(c)
+            locked = [r for r in g if r["k"] in old.KS]
+            for tag, r in [
+                ("old_rule_old_grid", old.choose_resolution(locked)),
+                ("new_rule_old_grid", setting(locked)[0]),
+                ("new_rule_new_grid", setting(g)[0]),
+            ]:
+                keep(f"{sc}_{i}", "synthetic", "whole", tag, r, g, y, l)
+    save("controls", "rule_domain", rows)

@@ -5,7 +5,7 @@ from study import *
 from diagnostics12 import grid_diag, fresh_controls
 from features12 import run, rostov
 from replay12 import replay
-from comparisons import main as compare
+from comparisons import main as compare, domain_effect
 
 
 def main(stage):
@@ -22,6 +22,7 @@ def main(stage):
         for i in range(1, 13):
             historic(i)
         compare()
+        domain_effect()
     if stage == "stability":
         for i in range(1, 13):
             grid_diag(i)
@@ -29,6 +30,9 @@ def main(stage):
                 for j in range(32 if i == 11 else 16):
                     outer(i, m, j)
     if stage == "synthetic-controls":
+        from truth12 import main as truth_diagnostics
+
+        truth_diagnostics()
         for sc in range(1, 9):
             for i in range(9):
                 fresh_controls(sc, i)

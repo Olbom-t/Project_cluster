@@ -5,6 +5,15 @@ from hashlib import sha256
 
 
 def invariants():
+    group = np.repeat(np.arange(4), [60, 30, 20, 10])
+    _, peer, g = chance(group, group, 8751)
+    np.testing.assert_allclose(peer, 1)
+    np.testing.assert_allclose(g, 1)
+    rng = np.random.default_rng(551)
+    adjusted = [
+        chance(group, rng.permutation(group), 700 + i)[1].mean() for i in range(80)
+    ]
+    assert abs(np.mean(adjusted)) < 0.02
     c, y = sample(3, 4)
     ids = list(map(str, range(c.shape[1])))
     canon, ix = old.canonical(c, ids)
