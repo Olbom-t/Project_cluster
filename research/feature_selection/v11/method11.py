@@ -63,7 +63,7 @@ def status(diff,multiplicity,reps,looks=3):
     a=.025/(multiplicity*looks)
     lo=avg-quantile(reps-1,a)*se
     hi=avg+quantile(reps-1,a/4)*se
-    verdict="NI" if lo.min()>=-.02-1e-12 else "harm" if hi.min()<-.02-1e-12 else "uncertain"
+    verdict="NI" if lo.min()>-.02+1e-12 else "harm" if hi.min()<-.02-1e-12 else "uncertain"
     # Positive ARI gain in either model is a union of two opportunities.
     gain=bool(np.any((avg[:,0]>=.02)&(avg[:,0]-quantile(reps-1,a/2)*se[:,0]>0)))
     return verdict,lo,hi,gain
