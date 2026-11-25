@@ -1,0 +1,11 @@
+test_invariance (__main__.Tests.test_invariance) ... ok
+test_limits (__main__.Tests.test_limits) ... ok
+test_max_beats_percentile (__main__.Tests.test_max_beats_percentile) ... ok
+test_perturb_once (__main__.Tests.test_perturb_once) ... ok
+test_rational_tv_and_exact_copy (__main__.Tests.test_rational_tv_and_exact_copy) ... ok
+test_status (__main__.Tests.test_status) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.891s
+
+OK

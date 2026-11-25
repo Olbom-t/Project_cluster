@@ -1,0 +1,5 @@
+kind,rep,model,s,alg,k,original,original_k,same_set,same_k,same_config,reduced,ari_procedure,ari_fixed,q,c10,seconds,dim,exact,found,false_reduction,latent
+base,1,multi,1.2.4.8,hierarchy,3,1.2.4.8,3,True,True,True,False,0.11510584781196892,0.11510584781196892,0.10306886765087692,0.0,3.7853972279999653,3,,0,,
+A,1,multi,1.2.4.8,hierarchy,3,1.2.4.8,3,True,True,True,False,0.11510584781196892,0.11510584781196892,0.10306886765087692,0.0,4.129745322999952,3,,0,,
+B,1,multi,1.2.4.8,hierarchy,3,1.2.4.8,3,True,True,True,False,0.11510584781196892,0.11510584781196892,0.10306886765087692,0.0,4.4905027409995455,3,,0,,
+fixed_B,1,multi,1.2.4.8,hierarchy,3,1.2.4.8,3,True,True,True,False,0.11510584781196892,0.11510584781196892,0.10306886765087692,0.0,4.832349385999805,3,,0,,

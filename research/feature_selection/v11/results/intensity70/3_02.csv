@@ -1,0 +1,5 @@
+kind,s,k,alg,same,ari,dim,exact,found,false_reduction,latent
+base,1.2.4.8,3,hierarchy,True,1.0,3,False,0,False,1.0
+A,3.4.8,3,hierarchy,True,1.0,2,True,1,False,1.0
+B,3.4.8,3,hierarchy,True,1.0,2,True,1,False,1.0
+fixed_B,3.4.8,3,hierarchy,True,1.0,2,True,1,False,1.0

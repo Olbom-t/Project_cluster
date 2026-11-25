@@ -1,0 +1,9 @@
+ver,mode,direction,s,alg,k
+9,fixed,geometry,1.2.8.20,hierarchy,12
+9,fixed,cluster,1.2.8.20,hierarchy,12
+9,adaptive,geometry,1.2.8.20,hierarchy,12
+9,adaptive,cluster,1.2.8.20,hierarchy,12
+10,fixed,both,2.4.8.17,hierarchy,32
+10,adaptive,both,2.4.8.17,hierarchy,32
+9,base,both,1.2.4.8.16,hierarchy,12
+10,base,both,1.2.4.8.16,hierarchy,32

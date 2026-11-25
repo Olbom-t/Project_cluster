@@ -1,0 +1,5 @@
+kind,rep,model,s,alg,k,original,original_k,same_set,same_k,same_config,reduced,ari_procedure,ari_fixed,q,c10,seconds,dim,exact,found,false_reduction,latent
+base,0,multi,1.2.4.8.16,medoids,3,1.2.4.8.16,3,True,True,False,False,1.0,1.0,0.2615530519258224,0.0,3.747149473999798,4,False,0,False,1.0
+A,0,multi,1.2.4.8.16,medoids,3,1.2.28,3,False,True,False,False,1.0,1.0,0.2615530519258224,0.0,3.781611965999673,4,False,0,False,1.0
+B,0,multi,1.2.4.8.16,medoids,3,1.2.28,3,False,True,False,False,1.0,1.0,0.2615530519258224,0.0,3.7833655999997973,4,False,0,False,1.0
+fixed_B,0,multi,1.2.4.8.16,medoids,3,1.2.28,3,False,True,False,False,1.0,1.0,0.2615530519258224,0.0,3.7852382719997877,4,False,0,False,1.0
