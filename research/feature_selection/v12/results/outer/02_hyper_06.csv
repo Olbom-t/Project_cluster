@@ -1,0 +1,5 @@
+mode,model,rep,alg,k,ari,peer,weak,same_k,same_alg
+fixed,hyper,6,medoids,8,0.6748821866274427,0.5842251640347521,0.24734982332155478,True,True
+k_only,hyper,6,medoids,6,0.6745799447266936,0.5770597415213866,0.2879858657243816,False,True
+algorithm_only,hyper,6,hierarchy,8,0.2836006835710451,0.2539504954620227,1.0,True,False
+joint,hyper,6,hierarchy,5,0.1369493310325888,0.1409298597742345,1.0,False,False

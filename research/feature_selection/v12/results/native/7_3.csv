@@ -1,0 +1,4 @@
+version,alg,k,ari
+v9,medoids,5,0.962249767061016
+v10,hierarchy,20,0.4738066237513787
+v11,hierarchy,3,0.7110438729198185

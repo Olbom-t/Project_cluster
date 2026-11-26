@@ -1,0 +1,13 @@
+fraction,model,rep,alg,k,ari_joint,ari_fixed,truth
+0.7,hyper,0,hierarchy,6,1.0,1.0,1.0
+0.7,hyper,1,hierarchy,6,1.0,1.0,1.0
+0.7,hyper,2,hierarchy,6,1.0,1.0,1.0
+0.7,multi,0,hierarchy,6,1.0,1.0,1.0
+0.7,multi,1,hierarchy,6,1.0,1.0,1.0
+0.7,multi,2,hierarchy,6,1.0,1.0,1.0
+0.95,hyper,0,hierarchy,6,1.0,1.0,1.0
+0.95,hyper,1,hierarchy,6,1.0,1.0,1.0
+0.95,hyper,2,hierarchy,6,1.0,1.0,1.0
+0.95,multi,0,hierarchy,6,1.0,1.0,1.0
+0.95,multi,1,hierarchy,6,1.0,1.0,1.0
+0.95,multi,2,hierarchy,6,1.0,1.0,1.0

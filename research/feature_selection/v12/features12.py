@@ -1,7 +1,4 @@
 from study import *
-from itertools import combinations
-from scipy.stats import spearmanr
-from metrics10 import deformation
 
 
 def candidates(c, ref):
@@ -281,7 +278,6 @@ def rostov():
     baseD = old.exact_matrix(c, old.atom(c.shape[1]))
     o = old.order_matrix(baseD)
     ident = (base.alg, int(base.k))
-    refy = old.fit(refmat, ident)[0]
     hist = pd.read_csv(HERE.parent / "v11/EXTERNAL.csv", dtype={"s": str})
     subsets = hist[
         (hist.kind == "B") & hist.file.str.startswith("11-") & hist.reduced

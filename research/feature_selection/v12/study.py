@@ -1,8 +1,6 @@
 from structure12 import *
 from independent import generate
 from method import selection
-import argparse
-from time import perf_counter
 
 OUT = HERE / "results"
 

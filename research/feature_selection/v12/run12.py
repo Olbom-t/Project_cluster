@@ -1,4 +1,4 @@
-"""Checkpointed research entry point. Run stages in the order documented in RUN.md."""
+"""Research entry point. Run stages in the order documented in RUN.md."""
 
 import argparse
 from study import *

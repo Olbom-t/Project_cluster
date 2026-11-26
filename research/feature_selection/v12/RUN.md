@@ -3,7 +3,7 @@
 Рабочий каталог — research/feature_selection/v12. Архив поставки содержит предыдущие исследовательские зависимости, исходные CSV двенадцати исторических выборов и подсчитанные таблицы. Источники по ТИК не требуются. Для просмотра результатов достаточно книги TABLES.xlsx, графиков CURVES.pdf и отчётов Markdown.
 
 ```bash
-python -m pip install -r ../v8/requirements.txt
+python -m pip install -r requirements.txt
 work12=$(mktemp -d)
 export V9_TABLES="$work12/tables"
 export NUMBA_CACHE_DIR="$work12/numba" MPLCONFIGDIR="$work12/mpl"

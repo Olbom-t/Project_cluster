@@ -1,8 +1,6 @@
 from audit import HERE, old, np, pd
 from metrics10 import CRIT
 from scipy.stats import t
-from scipy.spatial.distance import pdist
-from scipy.cluster.hierarchy import linkage
 import diptest
 from collections import defaultdict
 
