@@ -1,0 +1,22 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "libraries": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "numba": "0.66.0",
+    "llvmlite": "0.48.0",
+    "openpyxl": "3.1.5",
+    "XlsxWriter": "3.2.9",
+    "matplotlib": "3.10.8",
+    "diptest": "0.10.0",
+    "psutil": "7.2.2"
+  },
+  "process_pool_workers": 2,
+  "model_threads": 1,
+  "original_seconds": 43.06900580399997,
+  "sum_task_seconds": 1470.7098240210019,
+  "maximum_individual_process_peak_MiB": 482.93359375
+}
