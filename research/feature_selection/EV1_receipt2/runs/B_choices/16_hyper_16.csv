@@ -1,0 +1,3 @@
+mode,s,dim,reduced,alg,k,q,c10,nominated,search_pool,geo,ari_procedure
+fixed,1.2.4.8,3,False,hierarchy,20,0.05955063546832792,0.974918211559433,2,23,True,0.6182069447795693
+adaptive,1.2.4.8,3,False,hierarchy,20,0.05955063546832792,0.974918211559433,2,23,True,0.6182069447795693

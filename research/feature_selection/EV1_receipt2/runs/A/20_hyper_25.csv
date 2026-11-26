@@ -1,0 +1,2 @@
+s,dim,maxloss,loss99,nummax,exact,reconstruction,scope,metric_ok
+1.2.4.8.16.32.64.768.1024.2176.4096.8192,11,0.01980012799684931,0.010945350132304165,61996,False,0.01540781581317176,all_pairs,True

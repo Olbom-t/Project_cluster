@@ -1,0 +1,3 @@
+mode,s,dim,reduced,alg,k,q,c10,nominated,search_pool,geo,ari_procedure
+fixed,1.2.4.8,3,False,medoids,8,0.06442478389663968,0.9625922023182296,1,23,True,0.4301511723215599
+adaptive,1.2.4.8,3,False,medoids,8,0.06442478389663968,0.9625922023182296,1,23,True,0.4301511723215599

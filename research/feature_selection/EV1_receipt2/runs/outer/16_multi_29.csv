@@ -1,0 +1,5 @@
+mode,model,rep,alg,k,ari,peer,weak,same_k,same_alg
+fixed,multi,29,medoids,8,0.28985466508294594,0.21087632535000161,1.0,True,True
+k_only,multi,29,medoids,8,0.28985466508294594,0.21087632535000161,1.0,True,True
+algorithm_only,multi,29,medoids,8,0.28985466508294594,0.21087632535000161,1.0,True,True
+joint,multi,29,medoids,8,0.28985466508294594,0.21087632535000161,1.0,True,True

@@ -1,0 +1,5 @@
+mode,model,rep,alg,k,ari,peer,weak,same_k,same_alg
+fixed,hyper,10,hierarchy,2,1.0,1.0,0.0,True,True
+k_only,hyper,10,hierarchy,2,1.0,1.0,0.0,True,True
+algorithm_only,hyper,10,hierarchy,2,1.0,1.0,0.0,True,True
+joint,hyper,10,hierarchy,2,1.0,1.0,0.0,True,True

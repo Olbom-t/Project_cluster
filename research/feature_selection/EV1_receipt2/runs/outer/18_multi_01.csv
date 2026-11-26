@@ -1,0 +1,5 @@
+mode,model,rep,alg,k,ari,peer,weak,same_k,same_alg
+fixed,multi,1,hierarchy,80,0.3889590524742491,0.16130871629751323,0.8127615062761506,True,True
+k_only,multi,1,hierarchy,50,0.32268661287000855,0.15063885833604104,1.0,False,True
+algorithm_only,multi,1,hierarchy,80,0.3889590524742491,0.16130871629751323,0.8127615062761506,True,True
+joint,multi,1,hierarchy,50,0.32268661287000855,0.15063885833604104,1.0,False,True
