@@ -1,0 +1,3 @@
+file,model,repeat,arm,s,k,alg,reduced,same_s,same_structure,ARI
+140,hyper,6,B0,1.2.4.8.16,2,medoids,False,False,False,0.4317002328493349
+140,hyper,6,R,1.2.4.8.16,2,medoids,False,True,False,0.3936308987979722

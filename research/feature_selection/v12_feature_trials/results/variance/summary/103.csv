@@ -1,0 +1,2 @@
+file,arm,n,d,bank,added,original_nom,nom,new_nom,base_alg,base_k,base_Q,base_C,s,dim,reduced,alg,k,Q,C,ARI_base,cluster_pass,absolute_pass,NI_pass,accepted,bank_seconds,B0_screen_seconds,nom_seconds,confirm_seconds,reused,seconds,sc,rep,latent_loss,true_ARI,base_true_ARI,harm
+103,variance,144,5,75,0,1,1,0,hierarchy,20,0.12177985948477751,0.0,1.2.4.8.16,4,False,hierarchy,20,0.1217798594847775,0.0,1.0,2,0,0,0,0.07908809700006714,1.8143987099999777,0.00012143800017838657,0.0006333279998216312,True,0.02033785399999033,0,3,0.0,0.28922667579143607,0.28922667579143607,False

@@ -1,0 +1,5 @@
+file,model,repeat,arm,s,k,alg,reduced,same_s,same_structure,ARI
+100,hyper,0,B0,1.2.4.8.16,32,hierarchy,False,True,True,0.5581594720073647
+100,hyper,0,L,1.2.4.8.16,32,hierarchy,False,True,True,0.5581594720073647
+100,hyper,0,P,1.2.4.8.16,32,hierarchy,False,True,True,0.5581594720073647
+100,hyper,0,R,1.2.4.8.16,32,hierarchy,False,True,True,0.5581594720073647

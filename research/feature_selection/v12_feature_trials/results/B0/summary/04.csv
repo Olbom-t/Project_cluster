@@ -1,0 +1,2 @@
+file,arm,n,d,bank,added,original_nom,nom,new_nom,base_alg,base_k,base_Q,base_C,s,dim,reduced,alg,k,Q,C,ARI_base,cluster_pass,absolute_pass,NI_pass,accepted,bank_seconds,B0_screen_seconds,nom_seconds,confirm_seconds,reused,seconds
+4,B0,2866,4,23,0,3,3,0,hierarchy,3,0.09321469421139329,0.9511514305652478,1.2.4.8,3,False,hierarchy,3,0.0932146942113932,0.9511514305652478,1.0,0,6,0,0,,,6.502000132968533e-06,0.0009682219999831432,True,4.9625491100000545

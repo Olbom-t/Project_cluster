@@ -1,0 +1,2 @@
+file,arm,n,d,bank,added,original_nom,nom,new_nom,base_alg,base_k,base_Q,base_C,s,dim,reduced,alg,k,Q,C,ARI_base,cluster_pass,absolute_pass,NI_pass,accepted,bank_seconds,B0_screen_seconds,nom_seconds,confirm_seconds,reused,seconds,sc,rep,latent_loss,true_ARI,base_true_ARI,harm
+139,L,144,5,75,0,2,2,0,medoids,2,0.11846529105412354,0.0,1.2.4.8.16,4,False,medoids,2,0.1184652910541235,0.0,1.0,4,0,0,0,0.058814941000036924,1.8744104239999615,0.0011546929999894928,0.00045627500003320165,True,0.011430894000113767,6,3,0.0,,,False

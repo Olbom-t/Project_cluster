@@ -1,0 +1,16 @@
+s,op,already_present,finalist
+1.2.8.20,merge_pair,True,True
+1.2.8,omit_pair,True,False
+2.9.20,two_merges,True,False
+1.2.12.16,merge_pair,True,False
+1.2.16,omit_pair,True,False
+2.12.17,two_merges,True,False
+2.5.8.16,merge_pair,True,False
+2.8.16,omit_pair,True,False
+2.5.24,two_merges,True,False
+1.2.4.24,merge_pair,True,False
+1.2.4,omit_pair,True,False
+2.4.8.17,merge_pair,True,False
+2.4.8,omit_pair,True,False
+2.4.9.16,merge_pair,True,False
+2.4.16,omit_pair,True,False

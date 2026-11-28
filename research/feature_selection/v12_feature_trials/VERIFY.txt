@@ -1,0 +1,1 @@
+FS12-D: 20 real files, 38733 rows, 48 fresh synthetic files. 90 exact label refits. 53 paired interval recalculations. XLSX row counts and CRC verified. Initial, v12 and EV1 manifests verified.
