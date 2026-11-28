@@ -1,0 +1,2 @@
+candidate,base_k,risk_upper,candidate_k,pair_tail,max_loss,selected,k,dim,reasons
+1.2.4.8.48,20,2.324374433820405e-05,50,0.07060669456066945,0.0680464848252017,1.2.4.8.16.32,20,5,risk|TV99

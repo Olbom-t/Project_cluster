@@ -1,0 +1,2 @@
+s,k,risk,risk_upper,tail,maxloss,radius_upper3,margin_lower3,radius_upper20,margin_lower20,mean_H3,lower_H3,mean_H20,lower_H20,mean_Hadaptive,lower_Hadaptive,mean_M3,lower_M3,mean_M20,lower_M20,mean_Madaptive,lower_Madaptive,reason
+1.2.4.56,3,-2.0875426649265595e-05,-1.4952823687958035e-05,0.0,0.018270266668147572,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,accepted
