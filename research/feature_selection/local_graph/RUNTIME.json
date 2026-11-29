@@ -1,0 +1,16 @@
+{
+  "python": "3.12.14",
+  "packages": {
+    "scipy": "1.17.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "numba": "0.66.0",
+    "llvmlite": "0.48.0",
+    "diptest": "0.10.0",
+    "scikit-learn": "1.8.0",
+    "openpyxl": "3.1.5",
+    "xlsxwriter": "3.2.9"
+  },
+  "workers": 2,
+  "baseline_commit": "655ce2f"
+}

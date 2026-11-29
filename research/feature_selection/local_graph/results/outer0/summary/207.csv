@@ -1,0 +1,5 @@
+arm,mode,s,dim,reduced,alg,k,q,c10,latent_loss,true_ARI,full_true_ARI,harm,file,nominee,structural,eligible,shape,NI,n,d,base_Q,base_C,seconds
+local,fixed,1.2.4.8.16,4,False,hierarchy,3,0.08478336017176596,0.0,0.0,1.0,1.0,False,207,1.2.4.8.16,1.2.4.8.16,0,True,True,144,5,0.08478336017176596,0.0,0.45804286199927446
+local,adaptive,1.2.4.8.16,4,False,hierarchy,3,0.08478336017176596,0.0,0.0,1.0,1.0,False,207,1.2.4.8.16,1.2.4.8.16,0,True,True,144,5,0.08478336017176596,0.0,0.4580580439996993
+full,fixed,1.2.4.8.16,4,False,hierarchy,3,0.08478336017176596,0.0,0.0,1.0,1.0,False,207,1.2.4.8.16,1.2.4.8.16,0,True,True,144,5,0.08478336017176596,0.0,0.4580705370008218
+full,adaptive,1.2.4.8.16,4,False,hierarchy,3,0.08478336017176596,0.0,0.0,1.0,1.0,False,207,1.2.4.8.16,1.2.4.8.16,0,True,True,144,5,0.08478336017176596,0.0,0.4580826530000195
