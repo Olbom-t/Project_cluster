@@ -1,0 +1,2 @@
+file,model,rep,n,d,s,nom,dim,reduced,valid,n_dev,n_test,folds,leaves,ref_ari,reference,U,same_U,delta,same_delta,lower,worst,nom_maxloss,nom_loss99,nom_rec,dev_delta,status,alg,k,ARI,base_ARI,same_structure,same,same_nom,same_status,same_reference,seconds
+10,multi,10,694,4,1.2.4.8,1.2.4.8,3,False,694,360,180,0,1,,False,,,,,,,,,,,insufficient_folds,hierarchy,2,0.0109805727242653,0.0109805727242653,False,True,True,True,True,0.02639962699959142

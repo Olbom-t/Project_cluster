@@ -1,0 +1,4 @@
+sc,scenario,n,rep,role,s,nom,reduced,dim,k,alg,q,c10,loss,ARI_auto,ARI_known,J_auto,J_known,valid,n_dev,n_test,folds,leaves,ref_ari,reference,U,same_U,delta,same_delta,lower,worst,nom_maxloss,nom_loss99,nom_rec,dev_delta,status,seconds_file
+3,Блок N60 S12 V12,400,24,full,1.2.4.8,1.2.4.8,False,3,12,medoids,0.16564897660192837,0.0,0.0,0.0873622066128834,0.009373169302870533,0.20089285714285715,0.3153846153846154,400,266,134,0,1,,False,,,,,,,,,,,insufficient_folds,0.20189957799993863
+3,Блок N60 S12 V12,400,24,TD1,1.2.4.8,1.2.4.8,False,3,12,medoids,0.16564897660192837,0.0,0.0,0.0873622066128834,0.009373169302870533,0.20089285714285715,0.3153846153846154,400,266,134,0,1,,False,,,,,,,,,,,insufficient_folds,0.20190006899974833
+3,Блок N60 S12 V12,400,24,nominee,1.2.4.8,1.2.4.8,False,3,12,medoids,0.16564897660192837,0.0,0.0,0.0873622066128834,0.009373169302870533,0.20089285714285715,0.3153846153846154,400,266,134,0,1,,False,,,,,,,,,,,insufficient_folds,0.20190028899969548

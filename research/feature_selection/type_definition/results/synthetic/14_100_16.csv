@@ -1,0 +1,4 @@
+sc,scenario,n,rep,role,s,nom,reduced,dim,k,alg,q,c10,loss,ARI_auto,ARI_known,J_auto,J_known,valid,n_dev,n_test,folds,leaves,ref_ari,reference,U,same_U,delta,same_delta,lower,worst,nom_maxloss,nom_loss99,nom_rec,dev_delta,status,seconds_file
+14,Градиент,100,16,full,1.2.4.8,1.2.4.8,False,3,4,hierarchy,0.14548353211199977,0.0,0.0,,,,,100,66,34,0,1,,False,,,,,,,,,,,insufficient_folds,0.01844030600022961
+14,Градиент,100,16,TD1,1.2.4.8,1.2.4.8,False,3,4,hierarchy,0.14548353211199977,0.0,0.0,,,,,100,66,34,0,1,,False,,,,,,,,,,,insufficient_folds,0.018440807000388304
+14,Градиент,100,16,nominee,1.2.4.8,1.2.4.8,False,3,4,hierarchy,0.14548353211199977,0.0,0.0,,,,,100,66,34,0,1,,False,,,,,,,,,,,insufficient_folds,0.018440877000102773

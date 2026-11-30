@@ -1,0 +1,21 @@
+{
+  "python": "3.12.14",
+  "libraries": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "numba": "0.66.0",
+    "llvmlite": "0.48.0",
+    "openpyxl": "3.1.5",
+    "XlsxWriter": "3.2.9",
+    "diptest": "0.10.0"
+  },
+  "inherited_commit": "57a7fa8",
+  "cohort_commit": "e405a23",
+  "primary_weight_protocol": "912921e",
+  "primary_seed_phase": "4100+n",
+  "sum_synthetic_task_seconds": 105.51,
+  "sum_native_task_seconds": 0.54,
+  "sum_outer_task_seconds": 17.2
+}
