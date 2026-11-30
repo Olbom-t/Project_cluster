@@ -49,8 +49,9 @@ def real(i,model=None,j=0):
         else:
             r,y=structural(c,s,order)
         for v in ('alg','k','q','c5','c10','c15','c20','median','q90','big','bigq','worst','sil'):
-            summary[v]=r[v]
-            summary['base_'+v]=ref[v]
+            field='worst_group_q' if v=='worst' else v
+            summary[field]=r[v]
+            summary['base_'+field]=ref[v]
         summary.update(ARI_base=adjusted_rand_score(orig_labels.full,y),maxloss=0. if s==atom else ds['nom_maxloss'],
                        loss99=0. if s==atom else ds['nom_loss99'],reconstruction=0. if s==atom else ds['nom_rec'])
         write(path/'labels.csv',f[['source_line','uik']].assign(file=i,full=orig_labels.full.to_numpy(),primary=y+1))
