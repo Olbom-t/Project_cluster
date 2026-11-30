@@ -1,0 +1,17 @@
+sc,rep,role,s,change,alg,k,ARI,bank,nominated
+4,1,full,1.2.4.8,known_k_fixed_alg,medoids,2,0.009696969696969697,False,False
+4,1,full,1.2.4.8,known_k_auto_alg,medoids,2,0.009696969696969697,False,False
+4,1,full,1.2.4.8,auto_k_fixed_alg,medoids,3,0.15797979797979797,False,False
+4,1,full,1.2.4.8,auto_both,medoids,3,0.15797979797979797,False,False
+4,1,file,5.8,known_k_fixed_alg,medoids,2,0.35353535353535354,False,False
+4,1,file,5.8,known_k_auto_alg,medoids,2,0.35353535353535354,False,False
+4,1,file,5.8,auto_k_fixed_alg,medoids,2,0.35353535353535354,False,False
+4,1,file,5.8,auto_both,medoids,2,0.35353535353535354,False,False
+4,1,locked,1.14,known_k_fixed_alg,medoids,2,0.24242424242424243,True,False
+4,1,locked,1.14,known_k_auto_alg,medoids,2,0.24242424242424243,True,False
+4,1,locked,1.14,auto_k_fixed_alg,medoids,2,0.24242424242424243,True,False
+4,1,locked,1.14,auto_both,medoids,2,0.24242424242424243,True,False
+4,1,generator,1.2.12,known_k_fixed_alg,medoids,2,0.24242424242424243,True,False
+4,1,generator,1.2.12,known_k_auto_alg,hierarchy,2,0.22262626262626262,True,False
+4,1,generator,1.2.12,auto_k_fixed_alg,medoids,3,0.15313131313131312,True,False
+4,1,generator,1.2.12,auto_both,hierarchy,2,0.22262626262626262,True,False

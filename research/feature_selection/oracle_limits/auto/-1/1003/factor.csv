@@ -1,0 +1,17 @@
+sc,rep,role,s,change,alg,k,ARI,bank,nominated
+10,3,full,1.2.4.8,known_k_fixed_alg,hierarchy,4,0.7905754377734895,False,False
+10,3,full,1.2.4.8,known_k_auto_alg,hierarchy,4,0.7905754377734895,False,False
+10,3,full,1.2.4.8,auto_k_fixed_alg,hierarchy,2,0.8480808080808081,False,False
+10,3,full,1.2.4.8,auto_both,hierarchy,2,0.8480808080808081,False,False
+10,3,file,4.10,known_k_fixed_alg,hierarchy,4,0.9202206021229177,False,False
+10,3,file,4.10,known_k_auto_alg,hierarchy,4,0.9202206021229177,False,False
+10,3,file,4.10,auto_k_fixed_alg,hierarchy,2,0.8480808080808081,False,False
+10,3,file,4.10,auto_both,hierarchy,2,0.8480808080808081,False,False
+10,3,locked,2.8,known_k_fixed_alg,hierarchy,4,0.6817317905576573,True,False
+10,3,locked,2.8,known_k_auto_alg,hierarchy,4,0.6817317905576573,True,False
+10,3,locked,2.8,auto_k_fixed_alg,hierarchy,2,0.8480808080808081,True,False
+10,3,locked,2.8,auto_both,hierarchy,2,0.8480808080808081,True,False
+10,3,generator,1.4,known_k_fixed_alg,hierarchy,4,0.7854845377033054,True,False
+10,3,generator,1.4,known_k_auto_alg,hierarchy,4,0.7854845377033054,True,False
+10,3,generator,1.4,auto_k_fixed_alg,hierarchy,2,0.8480808080808081,True,False
+10,3,generator,1.4,auto_both,hierarchy,2,0.8480808080808081,True,False
