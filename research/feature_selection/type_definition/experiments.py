@@ -82,7 +82,7 @@ def real(i,model=None,j=0):
     write(dest,[summary])
 
 def fresh(sc,j,n):
-    vals=[generate(sc,4*j+b,3100+n) for b in range(n//100)]
+    vals=[generate(sc,4*j+b,4100+n) for b in range(n//100)]
     return np.vstack([v[0] for v in vals]), None if vals[0][2] is None else np.concatenate([v[2] for v in vals])
 
 def synth(sc,j,n):

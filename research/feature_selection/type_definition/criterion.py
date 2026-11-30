@@ -131,7 +131,9 @@ class Evidence:
             if ix is not None:
                 D=D[np.ix_(ix,ix)]
                 z=z[ix]
-            res.append(concordance(D,z,self.levels))
+            per_class=concordance(D,z,self.levels)
+            weights=np.bincount(z,minlength=8)[self.levels]/len(z)
+            res.append(np.r_[per_class,per_class @ weights])
         return np.mean(res,axis=0)
 
     def score(self,s):
@@ -142,11 +144,11 @@ def confirmation(e,nom):
     g=e.distances(nom)
     dif=e.scores(g)-e.base
     ix=np.arange(len(g[0]))
-    jk=np.array([(e.scores(g,ix[ix%8!=j])-e.scores(f,ix[ix%8!=j])).mean() for j in range(8)])
-    delta=dif.mean()
+    jk=np.array([(e.scores(g,ix[ix%8!=j])-e.scores(f,ix[ix%8!=j]))[-1] for j in range(8)])
+    delta=dif[-1]
     lower=delta-t.ppf(.95,7)*np.sqrt(7)*jk.std()
-    return dict(U=e.base.mean(),delta=delta,lower=lower,worst=dif.min(),
-                same_U=e.scores(f,same=True).mean(),same_delta=(e.scores(g,same=True)-e.scores(f,same=True)).mean())
+    return dict(U=e.base[-1],delta=delta,lower=lower,worst=dif[:-1].min(),
+                same_U=e.scores(f,same=True)[-1],same_delta=(e.scores(g,same=True)-e.scores(f,same=True))[-1])
 
 def feature_details(e):
     if not e.usable:
@@ -171,12 +173,12 @@ def feature_details(e):
         diff=e.base-e.score(mask)
         single[j]=diff
         rows.append(dict(column=j+1,B=b[j],W=w[j],noise=noise[j],within_corrected=w[j]-noise[j],
-                         signal_ratio=b[j]/max(1e-15,w[j]),span=span[j],conditional=diff.mean(),most_affected=diff.max()))
+                         signal_ratio=b[j]/max(1e-15,w[j]),span=span[j],conditional=diff[-1],most_affected=diff[:-1].max()))
     pairs=[]
     for i,j in combinations(range(d),2):
         mask=tuple(v for v in e.full if v not in (1<<i,1<<j))
         joint=e.base-e.score(mask)
-        pairs.append(dict(a=i+1,b=j+1,joint=joint.mean(),interaction=(joint-single[i]-single[j]).mean(),worst=joint.max()))
+        pairs.append(dict(a=i+1,b=j+1,joint=joint[-1],interaction=(joint-single[i]-single[j])[-1],worst=joint[:-1].max()))
     return rows,pairs
 
 def decide(raw,diagnostics=False):
@@ -202,15 +204,15 @@ def decide(raw,diagnostics=False):
     result.update(n_dev=n,n_test=len(data)-n,folds=len(ev),leaves=len(test.levels),reference=test.usable,
                   ref_ari=test.ari if len(test.levels)>1 else np.nan,status='insufficient_folds')
     if test.usable:
-        result.update(U=test.base.mean(),same_U=test.scores(test.distances(bits),same=True).mean())
+        result.update(U=test.base[-1],same_U=test.scores(test.distances(bits),same=True)[-1])
         if diagnostics:
             features,pairs=feature_details(test)
     if len(ev)>=2:
         candidates=[]
         for s in bank(raw.shape[1]):
             dif=[e.score(s)-e.base for e in ev]
-            if min(x.min() for x in dif)>=-.05:
-                candidates.append((np.mean([x.mean() for x in dif]),s))
+            if min(x[:-1].min() for x in dif)>=-.05:
+                candidates.append((np.average([x[-1] for x in dif],weights=[len(e.halves[0]) for e in ev]),s))
         result['status']='no_candidate'
         if candidates:
             peak=max(x for x,s in candidates)
