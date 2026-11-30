@@ -40,7 +40,9 @@ def em(x,k):
         score=x[:,axis%d].copy()
         if axis==d: score+=x[:,1]
         ix=np.argsort(score)
-        mu=np.stack([x[ix[min(n-1,(2*h+1)*n//(2*k))]] for h in range(k)])
+        mu=np.empty((k,d))
+        for h in range(k):
+            mu[h]=x[ix[min(n-1,(2*h+1)*n//(2*k))]]
         var=np.ones(d)
         pi=np.ones(k)/k
         prev=-np.inf
