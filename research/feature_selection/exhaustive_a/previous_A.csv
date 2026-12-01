@@ -1,0 +1,356 @@
+id,s,dimension,family,source
+2,1,1,direct,v11/historical_candidates
+2,1.14,1,closed,v11/historical_candidates
+2,1.2,2,direct,v11/historical_candidates
+2,1.2.12,2,closed,v11/historical_candidates
+2,1.4,2,direct,v11/historical_candidates
+2,1.4.10,2,closed,v11/historical_candidates
+2,1.6.8,2,closed,v11/historical_candidates
+2,1.8,2,direct,v11/historical_candidates
+2,2,1,direct,v11/historical_candidates
+2,2.13,1,closed,v11/historical_candidates
+2,2.4,2,direct,v11/historical_candidates
+2,2.4.9,2,closed,v11/historical_candidates
+2,2.5.8,2,closed,v11/historical_candidates
+2,2.8,2,direct,v11/historical_candidates
+2,3.12,1,closed,v11/historical_candidates
+2,3.4.8,2,closed,v11/historical_candidates
+2,4,1,direct,v11/historical_candidates
+2,4.11,1,closed,v11/historical_candidates
+2,4.8,2,direct,v11/historical_candidates
+2,5.10,1,closed,v11/historical_candidates
+2,6.9,1,closed,v11/historical_candidates
+2,7.8,1,closed,v11/historical_candidates
+2,8,1,direct,v11/historical_candidates
+3,1.12.16.32.16322,4,closed,v11/historical_candidates
+3,1.16.32.68.136.1026.15104,6,closed,v11/historical_candidates
+3,1.16.44.16322,3,closed,v11/historical_candidates
+3,1.2.4.8.16.32.64.128.512.1024.2048.4352.8192,12,closed,v11/historical_candidates
+3,1.2.4.8.16.32.64.128.512.1280.2048.4096.8192,12,closed,v11/historical_candidates
+3,1.4.16.32.64.136.1026.15104,7,closed,v11/historical_candidates
+3,1.4.16.40.16322,4,closed,v11/historical_candidates
+3,1.4.16.40.512.15810,5,closed,v11/historical_candidates
+3,1.4.16.96.136.1026.15104,6,closed,v11/historical_candidates
+3,1.4.8.16.32.128.1344.2050.12800,8,closed,v11/historical_candidates
+3,1.4.8.16.32.128.1344.2050.4608.8192,9,closed,v11/historical_candidates
+3,1.4.8.16.32.1344.2178.12800,7,closed,v11/historical_candidates
+3,1.4.8.16.32.16322,5,closed,v11/historical_candidates
+3,1.4.8.16.32.192.1026.2304.12800,8,closed,v11/historical_candidates
+3,1.4.8.16.32.2178.14144,6,closed,v11/historical_candidates
+3,1.4.8.16.32.512.1024.14786,7,closed,v11/historical_candidates
+3,1.4.8.16.32.512.1344.2178.12288,8,closed,v11/historical_candidates
+3,1.4.8.16.32.64.128.1026.2304.4096.8704,10,closed,v11/historical_candidates
+3,1.4.8.16.32.64.128.256.512.1026.2048.4096.8192,12,closed,v11/historical_candidates
+3,1.4.8.16.32.64.128.256.512.3074.4096.8192,11,closed,v11/historical_candidates
+3,1.4.8.16.32.64.128.258.512.1024.2048.4096.8192,12,closed,v11/historical_candidates
+3,1.4.8.16.32.64.128.512.1024.2048.12546,10,closed,v11/historical_candidates
+3,1.4.8.16.32.64.128.512.1024.2048.4354.8192,11,closed,v11/historical_candidates
+3,1.4.8.16.32.64.128.512.1024.2050.4352.8192,11,closed,v11/historical_candidates
+3,1.4.8.16.32.64.128.512.1026.14592,9,closed,v11/historical_candidates
+3,1.4.8.16.32.64.128.512.1026.2304.12288,10,closed,v11/historical_candidates
+3,1.4.8.16.32.64.128.512.1280.2050.4096.8192,11,closed,v11/historical_candidates
+3,1.4.8.16.32.64.128.512.2304.5122.8192,10,closed,v11/historical_candidates
+3,1.8.16.32.16326,4,closed,v11/historical_candidates
+3,1024.2048,2,direct,v11/historical_candidates
+3,128.1024.2048,3,direct,v11/historical_candidates
+3,16.16367,1,closed,v11/historical_candidates
+3,16.44.16323,2,closed,v11/historical_candidates
+3,16.45.16322,2,closed,v11/historical_candidates
+3,2.128.256.1024.2048,5,direct,v11/historical_candidates
+3,2.128.256.1024.2048.4096,6,direct,v11/historical_candidates
+3,2.64.128.256.1024.2048.4096,7,direct,v11/historical_candidates
+3,2.64.128.256.512.1024.2048.4096.8192,9,direct,v11/historical_candidates
+3,36.720.15627,2,closed,v11/historical_candidates
+3,4.16.40.16323,3,closed,v11/historical_candidates
+3,4.8.16.32.64.128.1026.2305.12800,8,closed,v11/historical_candidates
+3,4.8.16.32.64.128.512.1024.6402.8193,9,closed,v11/historical_candidates
+3,4.8.32.65.656.15618,5,closed,v11/historical_candidates
+3,688.15695,1,closed,v11/historical_candidates
+3,720.15663,1,closed,v11/historical_candidates
+3,8,1,direct,v11/historical_candidates
+3,8.16.36.16323,3,closed,v11/historical_candidates
+3,8.32.656.1028.14659,4,closed,v11/historical_candidates
+5,1.16,2,direct,v11/historical_candidates
+5,1.16.2498.13868,3,closed,v11/historical_candidates
+5,1.16.64.136.256.512.1024.2050.4128.8196,9,closed,v11/historical_candidates
+5,1.16.64.136.256.512.3074.4128.8196,8,closed,v11/historical_candidates
+5,1.16.64.136.768.3074.4128.8196,7,closed,v11/historical_candidates
+5,1.16.64.2434.4128.9740,5,closed,v11/historical_candidates
+5,1.2.16.32.64.128.256.512.1024.2048.4096.8204,11,closed,v11/historical_candidates
+5,1.2.16.32.64.136.256.512.1024.2048.4096.8196,11,closed,v11/historical_candidates
+5,1.2.16.32.64.136.256.512.2048.5120.8196,10,closed,v11/historical_candidates
+5,1.2.16.64.256.1024.2048.8192,8,direct,v11/historical_candidates
+5,1.2.4.8.16.64.256.512.2048.8192,10,direct,v11/historical_candidates
+5,1.2.4.8.32.64.128.256.1024.2048.4096.8720,11,closed,v11/historical_candidates
+5,1.2.4.8.32.64.128.256.512.1040.2048.4096.8192,12,closed,v11/historical_candidates
+5,1.2.8.16.32.64.128.256.512.1024.2048.4096.8196,12,closed,v11/historical_candidates
+5,1.4.16.32.64.520.4352.11394,7,closed,v11/historical_candidates
+5,1.4.16.64.16298,4,closed,v11/historical_candidates
+5,1.4.8.16.32.64.128.256.512.1026.2048.4096.8192,12,closed,v11/historical_candidates
+5,1.4.8.16.32.64.128.256.512.3074.4096.8192,11,closed,v11/historical_candidates
+5,1.4.8.16.32.64.128.512.2050.4352.9216,10,closed,v11/historical_candidates
+5,1.4.8.16.32.64.130.2560.4352.9216,9,closed,v11/historical_candidates
+5,1.4.8.16.32.64.130.512.2048.4352.9216,10,closed,v11/historical_candidates
+5,1.4.8.16.32.64.130.512.4352.11264,9,closed,v11/historical_candidates
+5,1.4.8.16.32.64.512.7554.8192,8,closed,v11/historical_candidates
+5,1.4.8.16.32.64.8066.8192,7,closed,v11/historical_candidates
+5,1.4.8.16.64.128.256.2050.4128.9728,9,closed,v11/historical_candidates
+5,1.4.8.16.64.130.544.4352.11264,8,closed,v11/historical_candidates
+5,1.8.16.64.2434.4128.9732,6,closed,v11/historical_candidates
+5,1024,1,direct,v11/historical_candidates
+5,128.1024,2,direct,v11/historical_candidates
+5,16,1,direct,v11/historical_candidates
+5,16.16367,1,closed,v11/historical_candidates
+5,16.3330.4841.8196,3,closed,v11/historical_candidates
+5,16.513.15854,2,closed,v11/historical_candidates
+5,16.513.3394.12460,3,closed,v11/historical_candidates
+5,16.513.3394.4264.8196,4,closed,v11/historical_candidates
+5,16.64.136.256.513.3074.4128.8196,7,closed,v11/historical_candidates
+5,16.64.136.513.3074.4384.8196,6,closed,v11/historical_candidates
+5,16.64.256.513.3074.4264.8196,6,closed,v11/historical_candidates
+5,16.64.3330.4777.8196,4,closed,v11/historical_candidates
+5,16.64.3843.12460,3,closed,v11/historical_candidates
+5,16.64.513.3074.4520.8196,5,closed,v11/historical_candidates
+5,16.64.513.3330.4264.8196,5,closed,v11/historical_candidates
+5,16.64.513.4264.11526,4,closed,v11/historical_candidates
+5,16.64.769.3074.4264.8196,5,closed,v11/historical_candidates
+5,16.8171.8196,2,closed,v11/historical_candidates
+5,2.128.512.1024.2048.4096,6,direct,v11/historical_candidates
+5,2.4.8.32.64.128.256.512.1024.2048.4096.8192,12,direct,v11/historical_candidates
+5,8171.8212,1,closed,v11/historical_candidates
+6,1,1,direct,v11/historical_candidates
+6,1.14,1,closed,v11/historical_candidates
+6,1.2,2,direct,v11/historical_candidates
+6,1.2.12,2,closed,v11/historical_candidates
+6,1.4,2,direct,v11/historical_candidates
+6,1.4.10,2,closed,v11/historical_candidates
+6,1.6.8,2,closed,v11/historical_candidates
+6,1.8,2,direct,v11/historical_candidates
+6,2,1,direct,v11/historical_candidates
+6,2.13,1,closed,v11/historical_candidates
+6,2.4,2,direct,v11/historical_candidates
+6,2.4.9,2,closed,v11/historical_candidates
+6,2.5.8,2,closed,v11/historical_candidates
+6,2.8,2,direct,v11/historical_candidates
+6,3.12,1,closed,v11/historical_candidates
+6,3.4.8,2,closed,v11/historical_candidates
+6,4,1,direct,v11/historical_candidates
+6,4.11,1,closed,v11/historical_candidates
+6,4.8,2,direct,v11/historical_candidates
+6,5.10,1,closed,v11/historical_candidates
+6,6.9,1,closed,v11/historical_candidates
+6,7.8,1,closed,v11/historical_candidates
+6,8,1,direct,v11/historical_candidates
+7,1.16.32.8138.8196,4,closed,v11/historical_candidates
+7,1.2.4.8.16.32.128.256.512.1088.2048.4096.8192,12,closed,v11/historical_candidates
+7,1.2.4.8.16.32.64.256.512.1152.2048.4096.8192,12,closed,v11/historical_candidates
+7,1.2.4.8.16.32.64.256.512.3200.4096.8192,11,closed,v11/historical_candidates
+7,1.4.10.16.32.64.256.512.1152.2048.4096.8192,11,closed,v11/historical_candidates
+7,1.4.16,3,direct,v11/historical_candidates
+7,1.4.16.32.256.520.3202.4160.8192,8,closed,v11/historical_candidates
+7,1.4.16.32.256.7882.8192,6,closed,v11/historical_candidates
+7,1.4.16.32.2826.5312.8192,6,closed,v11/historical_candidates
+7,1.4.16.32.512.1216.2314.4096.8192,8,closed,v11/historical_candidates
+7,1.4.16.32.512.7626.8192,6,closed,v11/historical_candidates
+7,1.4.16.32.64.256.7818.8192,7,closed,v11/historical_candidates
+7,1.4.16.32.72.256.640.7170.8192,8,closed,v11/historical_candidates
+7,1.4.16.32.7234.9096,5,closed,v11/historical_candidates
+7,1.4.16.32.904.15426,5,closed,v11/historical_candidates
+7,1.4.16.32.904.7234.8192,6,closed,v11/historical_candidates
+7,1.4.8.16.32.128.256.512.2050.5184.8192,10,closed,v11/historical_candidates
+7,1.4.8.16.32.192.256.512.2050.5120.8192,10,closed,v11/historical_candidates
+7,1.4.8.16.32.256.512.3202.4160.8192,9,closed,v11/historical_candidates
+7,1.4.8.16.32.256.640.7234.8192,8,closed,v11/historical_candidates
+7,1.4.8.16.32.256.7874.8192,7,closed,v11/historical_candidates
+7,1.4.8.16.32.320.512.3202.4096.8192,9,closed,v11/historical_candidates
+7,1.4.8.16.32.64.128.256.512.1024.2050.4096.8192,12,closed,v11/historical_candidates
+7,1.4.8.16.32.64.256.512.3202.4096.8192,10,closed,v11/historical_candidates
+7,1.4.8.16.32.64.256.640.2050.5120.8192,10,closed,v11/historical_candidates
+7,1.4.8.16.32.64.512.3202.4352.8192,9,closed,v11/historical_candidates
+7,1.4.8.16.32.896.7234.8192,7,closed,v11/historical_candidates
+7,1024,1,direct,v11/historical_candidates
+7,16.16367,1,closed,v11/historical_candidates
+7,16.265.16102,2,closed,v11/historical_candidates
+7,16.265.512.7362.8228,4,closed,v11/historical_candidates
+7,16.297.512.7362.8196,4,closed,v11/historical_candidates
+7,16.297.7362.8708,3,closed,v11/historical_candidates
+7,16.32.265.16070,3,closed,v11/historical_candidates
+7,16.7362.9005,2,closed,v11/historical_candidates
+7,16.7882.8485,2,closed,v11/historical_candidates
+7,16.809.7362.8196,3,closed,v11/historical_candidates
+7,16.8139.8228,2,closed,v11/historical_candidates
+7,2.4.16.32.64.137.256.512.1024.2048.4096.8192,11,closed,v11/historical_candidates
+7,2.4.8.32.64.128.256.512.1024.2048.4096.8192,12,direct,v11/historical_candidates
+7,2.64.128.256.1024.2048.4096,7,direct,v11/historical_candidates
+7,2.64.128.256.512.1024.2048.4096.8192,9,direct,v11/historical_candidates
+7,2.8.32.64.128.256.512.1024.2048.4096.8192,11,direct,v11/historical_candidates
+7,265.16118,1,closed,v11/historical_candidates
+7,4.16.32.257.16074,4,closed,v11/historical_candidates
+7,4.16.32.265.7874.8192,5,closed,v11/historical_candidates
+7,4.16.32.512.7362.8457,5,closed,v11/historical_candidates
+7,8171.8212,1,closed,v11/historical_candidates
+10,1,1,direct,v11/historical_candidates
+10,1.14,1,closed,v11/historical_candidates
+10,1.2,2,direct,v11/historical_candidates
+10,1.2.12,2,closed,v11/historical_candidates
+10,1.4,2,direct,v11/historical_candidates
+10,1.4.10,2,closed,v11/historical_candidates
+10,1.6.8,2,closed,v11/historical_candidates
+10,1.8,2,direct,v11/historical_candidates
+10,2,1,direct,v11/historical_candidates
+10,2.13,1,closed,v11/historical_candidates
+10,2.4,2,direct,v11/historical_candidates
+10,2.4.9,2,closed,v11/historical_candidates
+10,2.5.8,2,closed,v11/historical_candidates
+10,2.8,2,direct,v11/historical_candidates
+10,3.12,1,closed,v11/historical_candidates
+10,3.4.8,2,closed,v11/historical_candidates
+10,4,1,direct,v11/historical_candidates
+10,4.11,1,closed,v11/historical_candidates
+10,4.8,2,direct,v11/historical_candidates
+10,5.10,1,closed,v11/historical_candidates
+10,6.9,1,closed,v11/historical_candidates
+10,7.8,1,closed,v11/historical_candidates
+10,8,1,direct,v11/historical_candidates
+14,1.16.2530.5128.8708,4,closed,EV1/B_screen (reconstructed A pool)
+14,1.16.5128.11238,3,closed,EV1/B_screen (reconstructed A pool)
+14,1.2.4.16.32.512.1032.2496.4096.8192,9,closed,EV1/B_screen (reconstructed A pool)
+14,1.2.4.8.16.128.512.1024.4096.8192,10,direct,EV1/B_screen (reconstructed A pool)
+14,1.2.4.8.16.32.192.256.512.1024.2048.4096.8192,12,closed,EV1/B_screen (reconstructed A pool)
+14,1.2.4.8.16.32.256.512.1024.2240.4096.8192,11,closed,EV1/B_screen (reconstructed A pool)
+14,1.2.4.8.16.32.64.256.512.1024.2176.4096.8192,12,closed,EV1/B_screen (reconstructed A pool)
+14,1.2.4.8.16.32.64.256.512.1152.2048.4096.8192,12,closed,EV1/B_screen (reconstructed A pool)
+14,1.2.4.8.16.32.64.256.512.3200.4096.8192,11,closed,EV1/B_screen (reconstructed A pool)
+14,1.2.8.16.32.64.256.512.1028.2176.4096.8192,11,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.16.1032.2498.4128.8704,6,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.16.2530.5128.8704,5,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.16.32.2498.5128.8704,6,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.16.32.5128.11202,5,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.16.512.1032.2498.4128.8192,7,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.16.5128.11234,4,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.8.16.32.1024.2498.4096.8704,8,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.8.16.32.258.512.1088.2176.4096.8192,10,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.8.16.32.320.512.2176.5122.8192,9,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.8.16.32.512.1024.2498.4096.8192,9,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.8.16.32.64.256.512.1026.2176.4096.8192,11,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.8.16.32.64.256.512.2178.5120.8192,10,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.8.16.32.66.256.512.2176.5120.8192,10,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.8.16.32.66.512.2432.5120.8192,9,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.8.16.32.66.512.5120.10624,8,closed,EV1/B_screen (reconstructed A pool)
+14,1.4.8.16.32.66.512.7552.8192,8,closed,EV1/B_screen (reconstructed A pool)
+14,1.8.16.512.2530.5124.8192,6,closed,EV1/B_screen (reconstructed A pool)
+14,1.8.16.66.512.2464.5124.8192,7,closed,EV1/B_screen (reconstructed A pool)
+14,1033.2498.12852,2,closed,EV1/B_screen (reconstructed A pool)
+14,1033.2498.4148.8704,3,closed,EV1/B_screen (reconstructed A pool)
+14,128.256.1024.2048.4096,5,direct,EV1/B_screen (reconstructed A pool)
+14,16.16367,1,closed,EV1/B_screen (reconstructed A pool)
+14,16.5129.11238,2,closed,EV1/B_screen (reconstructed A pool)
+14,2.4.8.32.64.128.256.512.1024.2048.4096.8192,12,direct,EV1/B_screen (reconstructed A pool)
+14,2.64.128.256.1024.2048.4096,7,direct,EV1/B_screen (reconstructed A pool)
+14,20.1033.2498.4128.8704,4,closed,EV1/B_screen (reconstructed A pool)
+14,20.1033.2530.4096.8704,4,closed,EV1/B_screen (reconstructed A pool)
+14,20.16363,1,closed,EV1/B_screen (reconstructed A pool)
+14,20.2530.5129.8704,3,closed,EV1/B_screen (reconstructed A pool)
+14,2530.5129.8724,2,closed,EV1/B_screen (reconstructed A pool)
+14,256.1024.4096,3,direct,EV1/B_screen (reconstructed A pool)
+14,4.16.1033.2498.4128.8704,5,closed,EV1/B_screen (reconstructed A pool)
+14,4.16.16363,2,closed,EV1/B_screen (reconstructed A pool)
+14,4.16.32.1033.2498.4096.8704,6,closed,EV1/B_screen (reconstructed A pool)
+14,4.16.32.512.1033.2498.4096.8192,7,closed,EV1/B_screen (reconstructed A pool)
+14,4.8.16.32.512.1025.2498.4096.8192,8,closed,EV1/B_screen (reconstructed A pool)
+14,5129.11254,1,closed,EV1/B_screen (reconstructed A pool)
+14,7659.8724,1,closed,EV1/B_screen (reconstructed A pool)
+16,1,1,direct,EV1/B_screen (reconstructed A pool)
+16,1.14,1,closed,EV1/B_screen (reconstructed A pool)
+16,1.2,2,direct,EV1/B_screen (reconstructed A pool)
+16,1.2.12,2,closed,EV1/B_screen (reconstructed A pool)
+16,1.4,2,direct,EV1/B_screen (reconstructed A pool)
+16,1.4.10,2,closed,EV1/B_screen (reconstructed A pool)
+16,1.6.8,2,closed,EV1/B_screen (reconstructed A pool)
+16,1.8,2,direct,EV1/B_screen (reconstructed A pool)
+16,2,1,direct,EV1/B_screen (reconstructed A pool)
+16,2.13,1,closed,EV1/B_screen (reconstructed A pool)
+16,2.4,2,direct,EV1/B_screen (reconstructed A pool)
+16,2.4.9,2,closed,EV1/B_screen (reconstructed A pool)
+16,2.5.8,2,closed,EV1/B_screen (reconstructed A pool)
+16,2.8,2,direct,EV1/B_screen (reconstructed A pool)
+16,3.12,1,closed,EV1/B_screen (reconstructed A pool)
+16,3.4.8,2,closed,EV1/B_screen (reconstructed A pool)
+16,4,1,direct,EV1/B_screen (reconstructed A pool)
+16,4.11,1,closed,EV1/B_screen (reconstructed A pool)
+16,4.8,2,direct,EV1/B_screen (reconstructed A pool)
+16,5.10,1,closed,EV1/B_screen (reconstructed A pool)
+16,6.9,1,closed,EV1/B_screen (reconstructed A pool)
+16,7.8,1,closed,EV1/B_screen (reconstructed A pool)
+16,8,1,direct,EV1/B_screen (reconstructed A pool)
+17,1.2.4.8.16.32.128.256.512.1024.2048.8192,12,direct,EV1/B_screen (reconstructed A pool)
+17,1.2.4.8.16.32.128.256.512.1024.2112.4096.8192,12,closed,EV1/B_screen (reconstructed A pool)
+17,1.2.4.8.16.32.128.512.1280.2112.4096.8192,11,closed,EV1/B_screen (reconstructed A pool)
+17,1.2.4.8.16.32.256.512.1024.2048,10,direct,EV1/B_screen (reconstructed A pool)
+17,1.2.4.8.16.32.512.1280.2240.4096.8192,10,closed,EV1/B_screen (reconstructed A pool)
+17,1.2.4.8.16.32.64.128.256.512.3072.4096.8192,12,closed,EV1/B_screen (reconstructed A pool)
+17,1.2.4.8.16.32.64.128.512.1280.2048.4096.8192,12,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.16.16362,3,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.16.32.1026.15304,5,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.16.32.16330,4,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.16.32.256.512.1026.2120.12416,8,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.16.32.3402.4736.8192,6,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.16.32.4736.11594,5,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.16.32.512.1026.4224.10568,7,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.16.32.512.1282.2120.4224.8192,8,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.16.32.512.3402.4224.8192,7,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.16.32.64.512.1280.2058.4224.8192,9,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.16.32.64.512.3338.4224.8192,8,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.16.32.7112.9218,5,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.16.32.72.3330.4736.8192,7,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.16.32.8138.8192,5,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.16.512.1026.2376.12448,6,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.8.16.32.192.256.512.1026.2048.4096.8192,11,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.8.16.32.192.512.1280.2050.4096.8192,10,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.8.16.32.192.512.3330.4096.8192,9,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.8.16.32.3394.4736.8192,7,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.8.16.32.512.1280.2114.4224.8192,9,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.8.16.32.512.3394.4224.8192,8,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.8.16.32.64.128.512.1280.2050.4096.8192,11,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.8.16.32.64.128.512.3330.4096.8192,10,closed,EV1/B_screen (reconstructed A pool)
+17,1.4.8.16.32.8130.8192,6,closed,EV1/B_screen (reconstructed A pool)
+17,1024,1,direct,EV1/B_screen (reconstructed A pool)
+17,1558.14825,1,closed,EV1/B_screen (reconstructed A pool)
+17,16.16367,1,closed,EV1/B_screen (reconstructed A pool)
+17,16.4772.11595,2,closed,EV1/B_screen (reconstructed A pool)
+17,2.128.1024.2048,4,direct,EV1/B_screen (reconstructed A pool)
+17,2.64.128.256.512.1024.2048.4096.8192,9,direct,EV1/B_screen (reconstructed A pool)
+17,2.8.32.64.128.256.512.1024.2048.4096.8192,11,direct,EV1/B_screen (reconstructed A pool)
+17,20.16363,1,closed,EV1/B_screen (reconstructed A pool)
+17,4.1554.14825,2,closed,EV1/B_screen (reconstructed A pool)
+17,4.16,2,direct,EV1/B_screen (reconstructed A pool)
+17,4.16.16363,2,closed,EV1/B_screen (reconstructed A pool)
+17,4.16.32.16331,3,closed,EV1/B_screen (reconstructed A pool)
+17,4.16.32.4737.11594,4,closed,EV1/B_screen (reconstructed A pool)
+17,4.16.32.7112.9219,4,closed,EV1/B_screen (reconstructed A pool)
+17,4.16.33.16330,3,closed,EV1/B_screen (reconstructed A pool)
+17,4.16.4768.11595,3,closed,EV1/B_screen (reconstructed A pool)
+17,4.9.16.32.3394.4736.8192,6,closed,EV1/B_screen (reconstructed A pool)
+19,1,1,direct,EV1/B_screen (reconstructed A pool)
+19,1.14,1,closed,EV1/B_screen (reconstructed A pool)
+19,1.2,2,direct,EV1/B_screen (reconstructed A pool)
+19,1.2.12,2,closed,EV1/B_screen (reconstructed A pool)
+19,1.4,2,direct,EV1/B_screen (reconstructed A pool)
+19,1.4.10,2,closed,EV1/B_screen (reconstructed A pool)
+19,1.6.8,2,closed,EV1/B_screen (reconstructed A pool)
+19,1.8,2,direct,EV1/B_screen (reconstructed A pool)
+19,2,1,direct,EV1/B_screen (reconstructed A pool)
+19,2.13,1,closed,EV1/B_screen (reconstructed A pool)
+19,2.4,2,direct,EV1/B_screen (reconstructed A pool)
+19,2.4.9,2,closed,EV1/B_screen (reconstructed A pool)
+19,2.5.8,2,closed,EV1/B_screen (reconstructed A pool)
+19,2.8,2,direct,EV1/B_screen (reconstructed A pool)
+19,3.12,1,closed,EV1/B_screen (reconstructed A pool)
+19,3.4.8,2,closed,EV1/B_screen (reconstructed A pool)
+19,4,1,direct,EV1/B_screen (reconstructed A pool)
+19,4.11,1,closed,EV1/B_screen (reconstructed A pool)
+19,4.8,2,direct,EV1/B_screen (reconstructed A pool)
+19,5.10,1,closed,EV1/B_screen (reconstructed A pool)
+19,6.9,1,closed,EV1/B_screen (reconstructed A pool)
+19,7.8,1,closed,EV1/B_screen (reconstructed A pool)
+19,8,1,direct,EV1/B_screen (reconstructed A pool)
