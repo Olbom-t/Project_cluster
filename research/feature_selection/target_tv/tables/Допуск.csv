@@ -1,0 +1,11 @@
+file,native_C_path,native_Q_path,comparable_k,silhouette,stability,both_models_C,both_models_Q,passed
+2,False,False,False,False,False,False,False,False
+3,False,False,False,False,False,False,False,False
+5,False,False,False,False,False,False,False,False
+6,False,False,False,False,False,False,False,False
+7,False,False,False,False,False,False,False,False
+10,False,False,True,False,False,False,False,False
+14,False,False,True,False,False,False,False,False
+16,False,False,False,False,False,False,False,False
+17,False,False,True,False,True,False,False,False
+19,False,False,True,False,False,False,False,False
