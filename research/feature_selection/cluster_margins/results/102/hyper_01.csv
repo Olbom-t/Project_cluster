@@ -1,0 +1,2 @@
+mask,method,alg,k,dim,accept,test,n,q,c10,sil,bigq,worst,core,loss,ARI_base,truth_ARI,selected,outer_ARI,outer_J,outer_base_ARI,outer_base_J
+1.2.4.8,full,hierarchy,4,3,True,baseline,96,0.015964912280701755,1.0,0.9892392125779751,0.016842105263157894,0.017982456140350878,96,0,1.0,1.0,True,1.0,1.0,1.0,1.0

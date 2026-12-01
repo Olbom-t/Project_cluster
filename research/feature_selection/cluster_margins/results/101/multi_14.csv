@@ -1,0 +1,4 @@
+mask,method,alg,k,dim,accept,test,n,q,c10,sil,bigq,worst,core,loss,ARI_base,truth_ARI,cross,lost,falsepos,falseneg,upper_dQ,failed,R,H,M,lowest_lower,gain,selected,outer_ARI,outer_J,outer_base_ARI,outer_base_J
+1.2.4.8,full,hierarchy,2,3,True,baseline,96,0.07162280701754385,1.0,0.9357202518031237,0.07198245614035083,0.07198245614035083,96,0.0,1.0,1.0,,,,,,,,,,,,False,1.0,1.0,1.0,1.0
+1.2,CM1,hierarchy,2,2,True,NI,96,0.07162280701754385,1.0,0.9357202518031237,0.07198245614035083,0.07198245614035083,96,0.08701754385964913,1.0,1.0,0.0,0.0,0.0,0.0,0.0,,12.0,1.0,1.0,0.0,False,False,1.0,1.0,1.0,1.0
+1,CM1,hierarchy,2,1,True,NI,96,0.07162280701754385,1.0,0.9357202518031237,0.07198245614035083,0.07198245614035083,96,0.3445614035087719,1.0,1.0,0.0,0.0,0.0,0.0,0.0,,12.0,1.0,1.0,0.0,False,True,1.0,1.0,1.0,1.0
