@@ -1,0 +1,2 @@
+mask,dim,alg,k,q,c10,sil,absolute,accepted,test,truth,chosen,file
+1.2.4.8,3,hierarchy,4,0.026474999999999985,1.0,0.9812834897274421,True,True,baseline,1.0,True,202

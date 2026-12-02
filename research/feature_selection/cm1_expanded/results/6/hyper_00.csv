@@ -1,0 +1,2 @@
+mask,dim,alg,k,q,c10,sil,absolute,accepted,test,truth,chosen,file,ARI,J,base_ARI,base_J
+1.2.4.8,3,hierarchy,3,0.15459872862268972,0.0,0.5044711263074864,False,True,baseline,,True,6,0.42203209709071493,0.3097613434820521,0.42203209709071493,0.3097613434820521

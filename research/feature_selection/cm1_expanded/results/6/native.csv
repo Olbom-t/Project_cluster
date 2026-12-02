@@ -1,0 +1,3 @@
+mask,dim,alg,k,q,c10,sil,upper,bigq,worst,absolute,qpath,cpath,old_bad,rescued,ARI_base,failed,accepted,test,truth,chosen,file
+1.2.12,2,hierarchy,12,0.06843785252273951,0.9008189262966333,0.30095928891314633,-0.012538414033300214,0.0763620645700733,0.18048826003536161,True,True,False,150.0,0.0,0.6133134303017357,"individual,cover_NI,silhouette,worst",False,shape,,False,6
+1.2.4.8,3,medoids,6,0.08586762075134168,0.9226569608735213,0.4106962117580867,,,,True,,,,,,,True,baseline,,True,6
