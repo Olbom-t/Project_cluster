@@ -1,0 +1,3 @@
+mask,dim,accepted,test,origin,alg,k,q,c10,sil,bigq,worst,upper,old_bad,rescued,absolute,qpath,cpath,failures
+338.2600.4100.9345,3,False,shape,common assessment,hierarchy,50,0.13551607162371918,0.0,0.13132914147594477,0.12325960444642918,0.2020571043165467,0.00011179672809068578,199,0,False,False,False,individual
+464.2600.4100.9219,3,False,shape,common assessment,hierarchy,32,0.15177994781575344,0.0,0.13636873127556834,0.15167206859830748,0.2224927852557586,0.007693829555164181,143,0,False,False,False,individual

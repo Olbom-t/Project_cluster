@@ -1,0 +1,3 @@
+mask,dim,accepted,test,origin,alg,k,q,c10,sil,bigq,worst,upper,old_bad,rescued,absolute,qpath,cpath,failures
+1.2.4.8.16.32.64.256.8192,9,False,shape,common assessment,medoids,8,0.1921769991693725,0.0,0.19886117300439832,0.1933440506754325,0.3430208333333333,0.026517999487462956,260,0,False,False,False,"Q_bound,largest,worst,individual"
+2.4.8.16.32.64.128.256.512.1024.2049.4096.8192,12,False,shape,common assessment,medoids,20,0.14659195723633303,0.0,0.13531916720438064,0.13843123995554438,0.29691371150349477,-0.022633712729294406,256,0,False,True,False,"silhouette,worst,individual"
