@@ -1,0 +1,7 @@
+mask,dim,accepted,test,origin,failures,line_i,line_j,methods
+2.13,1,False,shape,common assessment,protected_pair,251,68,12.0-D B
+2.4.9,2,False,shape,common assessment,protected_pair,847,486,12.0-D B
+2.5.8,2,False,shape,common assessment,protected_pair,847,295,mass
+2.8,2,False,shape,common assessment,protected_pair,847,295,variance
+3.12,1,False,shape,common assessment,protected_pair,154,55,12.0-D B
+4.8,2,False,shape,common assessment,protected_pair,68,10,12.0-D B

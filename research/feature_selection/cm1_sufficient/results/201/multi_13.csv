@@ -1,0 +1,2 @@
+file,tag,method,mask,dim,q,c10,sil,alg,k,reduced,alternatives,n_alt,proposed,absolute,qpath,cpath,gain_Q,gain_C,ARI,J,delta_ARI,delta_J,slack_q,slack_c10,slack_sil,slack_bigq,slack_worst
+201,multi_13,CM1.2-D,2,1,0.106359649122807,0.0,0.9247914196880236,hierarchy,2,True,1|1.10|1.12|1.14|1.2|1.2.12|1.4|1.4.10|1.6|1.6.8|1.8|10|13|14|2|2.12|2.13|2.4|2.4.9|2.5|2.5.8|2.8|2.9|4.10|4.9|5|5.10|5.8|6|6.8|6.9|9,32,32,False,False,False,0.0,0.0,1.0,1.0,0.0,0.0,0.01,0.02,0.02,0.01000000000000007,0.01000000000000007

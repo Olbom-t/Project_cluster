@@ -1,0 +1,7 @@
+mask,dim,accepted,test,origin,failures,line_i,line_j,methods,alg,k,q,c10,sil,upper,bigq,worst,absolute,qpath,cpath,old_bad,rescued,ARI_base,failed,truth,chosen,file,ARI,J,base_ARI,base_J
+1.2,2,False,shape,common assessment,protected_pair,539.0,337.0,12.0-D B,,,,,,,,,,,,,,,,,,,,,,
+1.2.12,2,False,shape,CM1.1-D,"Q_bound,cover_NI,individual,largest,worst",,,CM1.2-D,hierarchy,2.0,0.1500421360726191,0.0,0.6928536570130175,0.0874875269017889,0.1499108033590457,0.2788268879264455,False,False,False,15.0,0.0,0.0685743048334941,"individual,cover_NI,Q_bound,largest,worst,quality_path",,False,10.0,,,,
+2.4,2,False,shape,common assessment,protected_pair,182.0,28.0,12.0-D B,,,,,,,,,,,,,,,,,,,,,,
+2.5.8,2,False,shape,common assessment,protected_pair,539.0,28.0,mass,,,,,,,,,,,,,,,,,,,,,,
+2.8,2,False,shape,common assessment,protected_pair,539.0,28.0,variance,,,,,,,,,,,,,,,,,,,,,,
+6.9,1,False,shape,common assessment,protected_pair,162.0,107.0,12.0-D B,,,,,,,,,,,,,,,,,,,,,,

@@ -1,0 +1,3 @@
+mask,dim,alg,k,q,c10,sil,upper,bigq,worst,absolute,qpath,cpath,old_bad,rescued,ARI_base,failed,accepted,test,truth,chosen,file,ARI,J,base_ARI,base_J,failures,origin,methods,line_i,line_j
+2.5.8,2,medoids,20.0,0.0577460556886965,0.9083969465648856,0.1592377871978438,0.0128429961502903,0.0499137113591795,0.1295815295815295,True,False,False,35.0,0.0,0.2818518822980771,"individual,cover_NI,silhouette,Q_bound,worst",False,shape,,False,16.0,,,,,"Q_bound,cover_NI,individual,silhouette,worst",CM1.1-D,CM1.2-D|mass,,
+2.8,2,,,,,,,,,,,,,,,,False,shape,,,,,,,,protected_pair,common assessment,12.0-D B|variance,238.0,122.0

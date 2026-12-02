@@ -1,0 +1,7 @@
+mask,dim,alg,k,q,c10,sil,upper,bigq,worst,absolute,qpath,cpath,old_bad,rescued,ARI_base,failed,accepted,test,truth,chosen,file,ARI,J,base_ARI,base_J,failures,origin,methods,line_i,line_j
+1.2,2,hierarchy,12.0,0.0730230968448017,0.9640582347588718,0.2997659776865192,-0.0773047561729316,0.0773073756504691,0.1345806268782267,True,True,True,325.0,0.0,0.2917924833945762,"individual,silhouette",False,shape,,False,6.0,,,,,"individual,silhouette",CM1.1-D,CM1.2-D|variance,,
+1.2.12,2,medoids,2.0,0.1605723370429252,0.0,0.5614320425244029,0.0053318983628714,0.1445593145201292,0.1780633096150336,False,False,False,4.0,0.0,0.9136617720037542,"individual,quality_path",False,shape,,False,6.0,,,,,individual,CM1.1-D,CM1.2-D|12.0-D B|mass,,
+1.6.8,2,,,,,,,,,,,,,,,,False,shape,,,,,,,,protected_pair,common assessment,12.0-D B,1925.0,45.0
+2.12,2,medoids,3.0,0.1664779082660104,0.0,0.541176180830562,0.0140163595768325,0.1868694218083042,0.1868694218083042,False,False,False,73.0,0.0,0.8065694063680315,"individual,silhouette,Q_bound,largest,worst,quality_path",False,shape,,False,6.0,,,,,"Q_bound,individual,largest,silhouette,worst",CM1.1-D,CM1.2-D,,
+2.4.9,2,,,,,,,,,,,,,,,,False,shape,,,,,,,,protected_pair,common assessment,12.0-D B,327.0,271.0
+2.5.8,2,hierarchy,12.0,0.0741990841087399,0.9708826205641492,0.3422329230284058,-0.0779299689149408,0.0734282603979369,0.3924676155445387,True,True,True,170.0,0.0,0.2871813746910838,"individual,silhouette,worst",False,shape,,False,6.0,,,,,"individual,silhouette,worst",CM1.1-D,CM1.2-D,,

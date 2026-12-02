@@ -1,0 +1,6 @@
+file,tag,method,mask,dim,q,c10,sil,alg,k,reduced,alternatives,n_alt,proposed,absolute,qpath,cpath,gain_Q,gain_C
+2,native,CM1.2-D,1.2.4.8,3,0.0656237536543194,0.9010600706713782,0.3106906795485927,medoids,8,False,,0,0,True,False,False,0.0,0.0
+2,native,12.0-D B,1.2.4.8,3,0.0656237536543194,0.9010600706713782,0.3106906795485927,medoids,8,False,,0,3,True,False,False,0.0,0.0
+2,native,GA1,1.2.4.8,3,0.0656237536543194,0.9010600706713782,0.3106906795485927,medoids,8,False,,0,0,True,False,False,0.0,0.0
+2,native,mass,1.2.4.8,3,0.0656237536543194,0.9010600706713782,0.3106906795485927,medoids,8,False,,0,1,True,False,False,0.0,0.0
+2,native,variance,1.2.4.8,3,0.0656237536543194,0.9010600706713782,0.3106906795485927,medoids,8,False,,0,1,True,False,False,0.0,0.0

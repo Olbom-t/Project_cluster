@@ -1,0 +1,13 @@
+file,method,mask,dim,blocks,omitted,chosen,internally_H,internally_M,identical_native_and_draw_H,identical_native_and_draw_M
+201,CM1.2-D,1,1,x1,x2 + x3 + x4,False,16,16,16,16
+201,CM1.2-D,1.14,1,x1 | x2 + x3 + x4,,False,16,16,16,16
+201,CM1.2-D,10,1,x2 + x4,x1 + x3,False,16,16,16,16
+201,CM1.2-D,13,1,x1 + x3 + x4,x2,False,16,16,16,16
+201,CM1.2-D,14,1,x2 + x3 + x4,x1,False,16,16,16,16
+201,CM1.2-D,2,1,x2,x1 + x3 + x4,True,16,16,16,16
+201,CM1.2-D,2.13,1,x2 | x1 + x3 + x4,,False,16,16,16,16
+201,CM1.2-D,5,1,x1 + x3,x2 + x4,False,16,16,16,16
+201,CM1.2-D,5.10,1,x1 + x3 | x2 + x4,,False,16,16,16,16
+201,CM1.2-D,6,1,x2 + x3,x1 + x4,False,16,16,16,16
+201,CM1.2-D,6.9,1,x2 + x3 | x1 + x4,,False,16,16,16,16
+201,CM1.2-D,9,1,x1 + x4,x2 + x3,False,16,16,16,16

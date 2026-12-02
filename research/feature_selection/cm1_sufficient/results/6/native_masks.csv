@@ -1,0 +1,5 @@
+mask,dim,accepted,test,origin,failures,line_i,line_j,methods,alg,k,q,c10,sil,upper,bigq,worst,absolute,qpath,cpath,old_bad,rescued,ARI_base,failed,truth,chosen,file
+1.2,2,False,shape,common assessment,protected_pair,1838.0,330.0,variance,,,,,,,,,,,,,,,,,,
+1.2.12,2,False,shape,CM1.1-D,"cover_NI,individual,silhouette,worst",,,CM1.2-D|mass,hierarchy,12.0,0.0684378525227395,0.9008189262966332,0.3009592889131463,-0.0125384140333002,0.0763620645700733,0.1804882600353616,True,True,False,150.0,0.0,0.6133134303017357,"individual,cover_NI,silhouette,worst",,False,6.0
+1.4.10,2,False,shape,common assessment,protected_pair,98.0,2.0,12.0-D B,,,,,,,,,,,,,,,,,,
+2.13,1,False,shape,common assessment,protected_pair,121.0,98.0,12.0-D B,,,,,,,,,,,,,,,,,,
