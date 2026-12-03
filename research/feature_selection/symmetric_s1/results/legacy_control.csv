@@ -1,0 +1,5 @@
+case,mode,cm12_unrestored,cm12_pair_veto,s1_local_bad,s1_pair_veto
+regroup,adaptive,0,False,0,False
+regroup,fixed_contrast,0,False,0,False
+loss,adaptive,0,True,78,True
+null,adaptive,1,False,23,True
