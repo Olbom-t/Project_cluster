@@ -42,3 +42,26 @@ def partition(x, k):
             return labels,step,True
         labels=nearest
     return labels,step,False
+
+def anchored_partition(x, F, start, margin):
+    """Keep well-separated original members and a medoid of every group."""
+    labels = np.asarray(start,dtype=int).copy()
+    locked = margin > .02+1e-12
+    k=len(np.unique(labels))
+    if not np.array_equal(np.unique(labels),np.arange(k)):
+        raise ValueError("Expected contiguous nonempty groups")
+    for h in range(k):
+        ix=np.flatnonzero(labels==h)
+        representative=ix[np.argmin(F[np.ix_(ix,ix)].sum(axis=1))]
+        locked[representative]=True
+    rows=np.arange(len(labels))
+    for step in range(1,101):
+        centers=np.array([np.median(x[labels==j],axis=0) for j in range(k)])
+        distances=cdist(x,centers,metric="cityblock")
+        nearest=distances.argmin(axis=1)
+        keep=locked | (distances[rows,labels]<=distances[rows,nearest])
+        nearest[keep]=labels[keep]
+        if np.array_equal(nearest,labels):
+            return labels,step,True
+        labels=nearest
+    return labels,step,False
