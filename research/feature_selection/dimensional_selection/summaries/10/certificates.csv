@@ -1,0 +1,5 @@
+id,mask,dim,ga1,cm12,reason
+10,2,1,False,отказ,защищённая пара
+10,2.13,1,False,отказ,защищённая пара
+10,2.8,2,False,отказ,"Q_bound,individual,silhouette"
+10,2.5.8,2,False,отказ,"individual,silhouette,worst"

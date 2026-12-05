@@ -1,0 +1,8 @@
+id,mask,dim,ga1,cm12,reason
+19,2,1,False,отказ,защищённая пара
+19,2.13,1,False,отказ,"Q_bound,cover_NI,individual"
+19,2.8,2,False,отказ,"Q_bound,cover_NI,individual"
+19,2.4,2,False,отказ,"Q_bound,individual,silhouette"
+19,2.4.9,2,False,отказ,individual
+19,1.2,2,False,отказ,"individual,silhouette"
+19,1.2.12,2,False,неопределённость,парный NI
