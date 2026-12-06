@@ -1,0 +1,2 @@
+arm,k,features,active,level,coverage10,radius,q,c10,bigq,worst,sil,unjustified,control_k,NI,passes,gain_targets,failures
+matched_control,50,"1,2,3,4,5,6","1,3,4,5",3,0.0,0.13864925008331438,0.17,0.0,0.14059376900264756,0.5044103667383799,0.07499450977977122,0.24464831804281345,50,False,False,,"hyper_sil,hyper_unjustified,hyper_worst,hyper_ari,hyper_weak,multi_sil,multi_unjustified,multi_worst,multi_ari,multi_weak"
