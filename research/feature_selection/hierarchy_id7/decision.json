@@ -1,0 +1,8 @@
+{
+  "passes": false,
+  "gain_targets": "q",
+  "native_failures": "sil,unjustified",
+  "model_failures": "hyper_sil,hyper_weak,multi_weak",
+  "macro_gain": true,
+  "recommend": false
+}
