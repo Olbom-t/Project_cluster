@@ -1,0 +1,7 @@
+id,passes,gain_targets,native_failures,model_failures,arm
+5,False,q,worst,"hyper_sil,hyper_unjustified,hyper_worst,hyper_ari,hyper_weak,hyper_k,multi_sil,multi_unjustified,multi_worst,multi_ari,multi_weak,multi_k",ward
+5,False,q,"sil,unjustified,worst","hyper_sil,hyper_unjustified,hyper_worst,hyper_ari,hyper_weak,multi_sil,multi_unjustified,multi_worst,multi_ari,multi_weak",matched
+7,False,q,worst,"hyper_worst,hyper_ari,hyper_weak,multi_sil,multi_unjustified,multi_worst,multi_ari,multi_weak",ward
+7,False,q,worst,"hyper_worst,hyper_ari,hyper_weak,multi_sil,multi_unjustified,multi_worst,multi_ari,multi_weak",matched
+19,False,ari,"c10,sil,unjustified,k","hyper_sil,hyper_unjustified,hyper_weak,hyper_k,multi_sil,multi_unjustified,multi_worst,multi_weak,multi_k",ward
+19,False,ari,"c10,sil,unjustified","hyper_sil,hyper_unjustified,multi_c10,multi_sil,multi_unjustified,multi_weak",matched
