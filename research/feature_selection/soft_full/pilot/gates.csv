@@ -1,0 +1,4 @@
+id,passes,gain_targets,native_failures,model_failures
+5,False,q,"sil,unjustified,worst,k","hyper_sil,hyper_unjustified,hyper_worst,hyper_ari,hyper_weak,hyper_k,multi_sil,multi_unjustified,multi_worst,multi_ari,multi_weak,multi_k"
+7,False,ari,"q,worst","hyper_q,hyper_worst,multi_q,multi_worst"
+19,False,"ari,q","sil,unjustified,k","hyper_sil,hyper_unjustified,hyper_k,multi_worst,multi_weak,multi_k"
