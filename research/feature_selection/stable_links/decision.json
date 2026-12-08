@@ -1,0 +1,14 @@
+{
+  "president": {
+    "primary": "control",
+    "passed": 0,
+    "files_with_mean_harm": 2,
+    "tested": 5
+  },
+  "duma": {
+    "primary": "control",
+    "passed": 0,
+    "files_with_mean_harm": 0,
+    "tested": 5
+  }
+}
