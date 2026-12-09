@@ -1,0 +1,6 @@
+{
+  "passes": false,
+  "gain_targets": "ari",
+  "native_failures": "worst",
+  "model_failures": "hyper_worst,multi_sil,multi_unjustified,multi_worst"
+}
