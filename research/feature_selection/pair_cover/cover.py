@@ -36,7 +36,7 @@ def prefix(order,B,minimum):
     last=0;bad=0;at_last=0
     for pos,i in enumerate(order):
         for t in range(pos):
-            bad+=int(B[i,order[t]])
+            bad+=B[i,order[t]]
         m=pos+1
         if m>=minimum and 40*bad<=m*(m-1):
             last=m;at_last=bad
@@ -45,14 +45,14 @@ def prefix(order,B,minimum):
 def rates(bad,sizes):
     return 2*bad/(sizes*(sizes-1))
 
-def fit(counts,F):
+def fit(counts,F, *, pair_scores=None, diagnostics=False):
     x=np.asarray(counts,dtype=np.int64)
     totals=x.sum(1)
     if np.any(x<0) or np.any(totals<=0) or len(x)<2 or F.shape!=(len(x),len(x)):
         raise ValueError('Expected positive vote totals and matching full TV')
     z=np.sqrt((x+.5)/(totals[:,None]+x.shape[1]/2))
     n=len(x); minimum=1+int(np.ceil(1/ALPHA))
-    B=risk_edges(x,totals,F)
+    B=risk_edges(x,totals,F) if pair_scores is None else pair_scores
     A=F>TAU
     near=F<=TAU/2
     density=near.sum(1)
@@ -102,4 +102,7 @@ def fit(counts,F):
             noisy[rest,g]+=B[free[rest],obs]
             raw[rest,g]+=A[free[rest],obs]
     assert np.all(y>=0) and np.array_equal(np.bincount(y),sizes)
-    return y,dict(core_sizes=core_sizes,seeds=seeds,remainder=len(free))
+    info=dict(core_sizes=core_sizes,seeds=seeds,remainder=len(free))
+    if diagnostics:
+        info.update(initial_groups=groups,stop_seed=int(seed))
+    return y,info
