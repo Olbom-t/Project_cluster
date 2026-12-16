@@ -1,0 +1,9 @@
+mask,dim,blocks,k,sources,q,c10,bigq,worst,sil,unjustified,loss,trainH,trainM,stability,budget,selected,role
+FULL,3,1 | 2 | 3 | 4,2,full,0.08685552711728109,0.567843137254902,0.05551667006132323,0.11941117021997269,0.49683229787421035,0.08470588235294117,0.0,0.946962177081609,0.7509578098279759,0.7509578098279759,True,True,auto
+2.13,1,2 | 1+3+4,1,mass_now;mass|variance|utility;utility_aggregate;variance_now,,,,,,,,,,,False,False,
+2.5.8,2,2 | 1+3 | 4,1,mass_now;mass|variance;pair_now;variance_now,,,,,,,,,,,False,False,
+1.2.12,2,1 | 2 | 3+4,1,pair_now;utility;utility_aggregate,,,,,,,,,,,False,False,
+1.4.10,2,1 | 3 | 2+4,1,pair_now,,,,,,,,,,,False,False,
+3.4.8,2,1+2 | 3 | 4,1,pair_now,,,,,,,,,,,False,False,
+1.6.8,2,1 | 2+3 | 4,1,pair_now,,,,,,,,,,,False,False,
+2.4.9,2,2 | 3 | 1+4,2,pair_now,0.08828003654670064,0.5533333333333333,0.049934410850726745,0.11908462696895097,0.5015636857143798,0.08392156862745098,0.24728054113259923,0.9325182185929981,0.0,0.0,True,False,compact

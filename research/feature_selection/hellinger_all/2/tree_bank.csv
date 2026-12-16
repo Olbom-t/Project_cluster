@@ -1,0 +1,10 @@
+mask,dim,blocks,k,sources
+FULL,3,1 | 2 | 3 | 4,1,full
+2.13,1,2 | 1+3+4,1,mass_now;mass|variance;variance_now
+7.8,1,1+2+3 | 4,1,utility;utility_aggregate
+2.5.8,2,2 | 1+3 | 4,1,mass_now;mass|variance|utility;pair_now;utility_aggregate;variance_now
+1.4.10,2,1 | 3 | 2+4,1,pair_now
+3.4.8,2,1+2 | 3 | 4,1,pair_now
+1.6.8,2,1 | 2+3 | 4,1,pair_now
+2.4.9,2,2 | 3 | 1+4,1,pair_now
+1.2.12,2,1 | 2 | 3+4,1,pair_now

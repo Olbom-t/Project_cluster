@@ -1,0 +1,15 @@
+id,fixed,arm,n,joint,joint_share
+5,False,anchor,3643,0,0.0
+5,False,leader,3643,0,0.0
+5,False,output,3643,0,0.0
+5,False,y,3643,0,0.0
+7,False,anchor,4103,0,0.0
+7,False,leader,4103,0,0.0
+7,False,output,4103,0,0.0
+7,False,y,4103,0,0.0
+19,False,anchor,1408,0,0.0
+19,False,leader,1408,0,0.0
+19,False,output,1408,0,0.0
+19,False,y,1408,0,0.0
+19,True,anchor,1408,371,0.2634943181818182
+19,True,y,1408,709,0.5035511363636364
